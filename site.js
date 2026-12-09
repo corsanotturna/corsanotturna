@@ -41,6 +41,18 @@
   if (cfg.kofi) { follow.appendChild(external(btn(cfg.kofi, "Tip on Ko-fi", "btn-kofi btn-small"))); any = true; }
   if (any) document.querySelectorAll("[data-follow]").forEach(function (n) { n.hidden = false; });
 
+  // follow links in the footer (shown whenever any social page is set)
+  var footLinks = document.getElementById("foot-follow-links");
+  if (footLinks) {
+    var anySocial = false;
+    Object.keys(names).forEach(function (k) {
+      if (!social[k]) return;
+      footLinks.appendChild(external(el("a", { href: social[k] }, names[k])));
+      anySocial = true;
+    });
+    if (anySocial) document.getElementById("foot-follow").hidden = false;
+  }
+
   // contact email
   if (cfg.email) {
     var link = document.getElementById("contact-link");

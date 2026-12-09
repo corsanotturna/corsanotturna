@@ -304,6 +304,7 @@ code { font-family: inherit; font-weight: 600; color: var(--bianco); }
 .foot-inner p { margin: 0 0 8px; color: var(--nebbia); font-size: 15px; max-width: 40rem; }
 .foot-logo { height: 24px; width: auto; margin-bottom: 20px; }
 .foot .small { margin-top: 18px; font-size: 14px; }
+.foot-follow span a + a { margin-left: 14px; }
 
 /* ---------- smaller screens ---------- */
 @media (max-width: 860px) {

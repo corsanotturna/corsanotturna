@@ -19,7 +19,7 @@ window.CORSA = {
   // Your social pages (full links)
   social: {
     youtube: "",
-    tiktok: "",
+    tiktok: "https://www.tiktok.com/@corsanotturna",
     instagram: "",
     discord: ""
   },
