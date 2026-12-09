@@ -97,7 +97,7 @@
                         "height": 124,
                         "locked": false,
                         "visible": true,
-                        "width": 132,
+                        "width": 172,
                         "x": 20,
                         "y": 16
                     },
@@ -166,7 +166,7 @@
                         "height": 5,
                         "locked": false,
                         "visible": true,
-                        "width": 132,
+                        "width": 172,
                         "x": 20,
                         "y": 16
                     },
@@ -236,7 +236,7 @@
                         "locked": false,
                         "visible": true,
                         "width": 17.04,
-                        "x": 143.48,
+                        "x": 183.48,
                         "y": 7.48
                     },
                     "id": 4,
@@ -391,7 +391,7 @@
                         "height": 90,
                         "locked": false,
                         "visible": true,
-                        "width": 132,
+                        "width": 118,
                         "x": 20,
                         "y": 46
                     },
@@ -407,12 +407,107 @@
                         "fontFamily": "Lato",
                         "fontSize": 60,
                         "fontWeight": 500,
-                        "horizontalAlignment": "AlignCenter",
+                        "horizontalAlignment": "AlignRight",
                         "paddingBottom": 0,
                         "paddingLeft": 0,
                         "paddingRight": 0,
                         "paddingTop": 0,
                         "text": "P4",
+                        "verticalAlignment": "AlignCenter",
+                        "wrapText": false
+                    },
+                    "textEffect": {
+                        "shadowBlur": 0,
+                        "shadowColor": {
+                            "color": "#00000000",
+                            "type": "SOLID"
+                        },
+                        "shadowDepth": 0,
+                        "shadowDirection": 0
+                    },
+                    "type": "Text.qml"
+                },
+                {
+                    "actions": {},
+                    "binding": {
+                        "text.text": {
+                            "methods": [
+                                "(function(){var n=(function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/CurrentCarCount\").value); return n>0?\"/\"+n:\"\";})()",
+                                "_result"
+                            ],
+                            "type": "METHOD_CHAINING"
+                        }
+                    },
+                    "borderStyle": {
+                        "allBorders": 0,
+                        "allCornerRadius": 0,
+                        "borderColor": {
+                            "color": "#00000000",
+                            "type": "SOLID"
+                        },
+                        "bordersBottom": 0,
+                        "bordersLeft": 0,
+                        "bordersRight": 0,
+                        "bordersTop": 0,
+                        "radiusBottomLeft": 0,
+                        "radiusBottomRight": 0,
+                        "radiusTopLeft": 0,
+                        "radiusTopRight": 0
+                    },
+                    "children": [],
+                    "effect": {
+                        "blinkDelay": 250,
+                        "blinkEnabled": false,
+                        "blurRadius": 0,
+                        "gravitySensorEnabled": false,
+                        "opacity": 100,
+                        "outerShadow": {
+                            "blur": 0,
+                            "color": {
+                                "color": "#00000000",
+                                "type": "SOLID"
+                            },
+                            "depth": 0,
+                            "direction": 0
+                        },
+                        "rotation": 0
+                    },
+                    "general": {
+                        "backgroundColor": {
+                            "color": "#00000000",
+                            "type": "SOLID"
+                        },
+                        "borderColor": {
+                            "color": "#00000000",
+                            "type": "SOLID"
+                        },
+                        "borderRadius": 0,
+                        "borderWidth": 0,
+                        "height": 34,
+                        "locked": false,
+                        "visible": true,
+                        "width": 48,
+                        "x": 141,
+                        "y": 89
+                    },
+                    "id": 7,
+                    "macros": {},
+                    "name": "Position cars",
+                    "plugins": [],
+                    "text": {
+                        "fontColor": {
+                            "color": "#FF8E9885",
+                            "type": "SOLID"
+                        },
+                        "fontFamily": "Lato",
+                        "fontSize": 26,
+                        "fontWeight": 500,
+                        "horizontalAlignment": "AlignLeft",
+                        "paddingBottom": 0,
+                        "paddingLeft": 0,
+                        "paddingRight": 0,
+                        "paddingTop": 0,
+                        "text": "/18",
                         "verticalAlignment": "AlignCenter",
                         "wrapText": false
                     },
@@ -486,11 +581,11 @@
                         "height": 84,
                         "locked": false,
                         "visible": true,
-                        "width": 702,
-                        "x": 176,
+                        "width": 676,
+                        "x": 216,
                         "y": 34
                     },
-                    "id": 7,
+                    "id": 8,
                     "macros": {},
                     "name": "Rev dim 0",
                     "plugins": [],
@@ -555,11 +650,11 @@
                         "height": 84,
                         "locked": false,
                         "visible": true,
-                        "width": 216,
-                        "x": 878,
+                        "width": 208,
+                        "x": 892,
                         "y": 34
                     },
-                    "id": 8,
+                    "id": 9,
                     "macros": {},
                     "name": "Rev dim 13",
                     "plugins": [],
@@ -624,11 +719,11 @@
                         "height": 84,
                         "locked": false,
                         "visible": true,
-                        "width": 162,
-                        "x": 1094,
+                        "width": 156,
+                        "x": 1100,
                         "y": 34
                     },
-                    "id": 9,
+                    "id": 10,
                     "macros": {},
                     "name": "Rev dim 17",
                     "plugins": [],
@@ -684,11 +779,11 @@
                         "height": 84,
                         "locked": false,
                         "visible": true,
-                        "width": 702,
-                        "x": 176,
+                        "width": 676,
+                        "x": 216,
                         "y": 34
                     },
-                    "id": 10,
+                    "id": 11,
                     "linearGauge": {
                         "alternateStyle": {
                             "gaugeColor": {
@@ -765,11 +860,11 @@
                         "height": 84,
                         "locked": false,
                         "visible": true,
-                        "width": 216,
-                        "x": 878,
+                        "width": 208,
+                        "x": 892,
                         "y": 34
                     },
-                    "id": 11,
+                    "id": 12,
                     "linearGauge": {
                         "alternateStyle": {
                             "gaugeColor": {
@@ -846,11 +941,11 @@
                         "height": 84,
                         "locked": false,
                         "visible": true,
-                        "width": 162,
-                        "x": 1094,
+                        "width": 156,
+                        "x": 1100,
                         "y": 34
                     },
-                    "id": 12,
+                    "id": 13,
                     "linearGauge": {
                         "alternateStyle": {
                             "gaugeColor": {
@@ -937,10 +1032,10 @@
                         "locked": false,
                         "visible": true,
                         "width": 124.85,
-                        "x": 110.57,
+                        "x": 150.57,
                         "y": 67.09
                     },
-                    "id": 13,
+                    "id": 14,
                     "macros": {},
                     "name": "Rev cut 00",
                     "plugins": [],
@@ -1006,10 +1101,10 @@
                         "locked": false,
                         "visible": true,
                         "width": 124.85,
-                        "x": 164.57,
+                        "x": 202.57,
                         "y": 67.09
                     },
-                    "id": 14,
+                    "id": 15,
                     "macros": {},
                     "name": "Rev cut 01",
                     "plugins": [],
@@ -1075,10 +1170,10 @@
                         "locked": false,
                         "visible": true,
                         "width": 124.85,
-                        "x": 218.57,
+                        "x": 254.57,
                         "y": 67.09
                     },
-                    "id": 15,
+                    "id": 16,
                     "macros": {},
                     "name": "Rev cut 02",
                     "plugins": [],
@@ -1144,10 +1239,10 @@
                         "locked": false,
                         "visible": true,
                         "width": 124.85,
-                        "x": 272.57,
+                        "x": 306.57,
                         "y": 67.09
                     },
-                    "id": 16,
+                    "id": 17,
                     "macros": {},
                     "name": "Rev cut 03",
                     "plugins": [],
@@ -1213,10 +1308,10 @@
                         "locked": false,
                         "visible": true,
                         "width": 124.85,
-                        "x": 326.57,
+                        "x": 358.57,
                         "y": 67.09
                     },
-                    "id": 17,
+                    "id": 18,
                     "macros": {},
                     "name": "Rev cut 04",
                     "plugins": [],
@@ -1282,10 +1377,10 @@
                         "locked": false,
                         "visible": true,
                         "width": 124.85,
-                        "x": 380.57,
+                        "x": 410.57,
                         "y": 67.09
                     },
-                    "id": 18,
+                    "id": 19,
                     "macros": {},
                     "name": "Rev cut 05",
                     "plugins": [],
@@ -1351,10 +1446,10 @@
                         "locked": false,
                         "visible": true,
                         "width": 124.85,
-                        "x": 434.57,
+                        "x": 462.57,
                         "y": 67.09
                     },
-                    "id": 19,
+                    "id": 20,
                     "macros": {},
                     "name": "Rev cut 06",
                     "plugins": [],
@@ -1420,10 +1515,10 @@
                         "locked": false,
                         "visible": true,
                         "width": 124.85,
-                        "x": 488.57,
+                        "x": 514.57,
                         "y": 67.09
                     },
-                    "id": 20,
+                    "id": 21,
                     "macros": {},
                     "name": "Rev cut 07",
                     "plugins": [],
@@ -1489,10 +1584,10 @@
                         "locked": false,
                         "visible": true,
                         "width": 124.85,
-                        "x": 542.57,
+                        "x": 566.57,
                         "y": 67.09
                     },
-                    "id": 21,
+                    "id": 22,
                     "macros": {},
                     "name": "Rev cut 08",
                     "plugins": [],
@@ -1558,10 +1653,10 @@
                         "locked": false,
                         "visible": true,
                         "width": 124.85,
-                        "x": 596.57,
+                        "x": 618.57,
                         "y": 67.09
                     },
-                    "id": 22,
+                    "id": 23,
                     "macros": {},
                     "name": "Rev cut 09",
                     "plugins": [],
@@ -1627,10 +1722,10 @@
                         "locked": false,
                         "visible": true,
                         "width": 124.85,
-                        "x": 650.57,
+                        "x": 670.57,
                         "y": 67.09
                     },
-                    "id": 23,
+                    "id": 24,
                     "macros": {},
                     "name": "Rev cut 10",
                     "plugins": [],
@@ -1696,10 +1791,10 @@
                         "locked": false,
                         "visible": true,
                         "width": 124.85,
-                        "x": 704.57,
+                        "x": 722.57,
                         "y": 67.09
                     },
-                    "id": 24,
+                    "id": 25,
                     "macros": {},
                     "name": "Rev cut 11",
                     "plugins": [],
@@ -1765,10 +1860,10 @@
                         "locked": false,
                         "visible": true,
                         "width": 124.85,
-                        "x": 758.57,
+                        "x": 774.57,
                         "y": 67.09
                     },
-                    "id": 25,
+                    "id": 26,
                     "macros": {},
                     "name": "Rev cut 12",
                     "plugins": [],
@@ -1834,10 +1929,10 @@
                         "locked": false,
                         "visible": true,
                         "width": 124.85,
-                        "x": 812.57,
+                        "x": 826.57,
                         "y": 67.09
                     },
-                    "id": 26,
+                    "id": 27,
                     "macros": {},
                     "name": "Rev cut 13",
                     "plugins": [],
@@ -1903,10 +1998,10 @@
                         "locked": false,
                         "visible": true,
                         "width": 124.85,
-                        "x": 866.57,
+                        "x": 878.57,
                         "y": 67.09
                     },
-                    "id": 27,
+                    "id": 28,
                     "macros": {},
                     "name": "Rev cut 14",
                     "plugins": [],
@@ -1972,10 +2067,10 @@
                         "locked": false,
                         "visible": true,
                         "width": 124.85,
-                        "x": 920.57,
+                        "x": 930.57,
                         "y": 67.09
                     },
-                    "id": 28,
+                    "id": 29,
                     "macros": {},
                     "name": "Rev cut 15",
                     "plugins": [],
@@ -2041,10 +2136,10 @@
                         "locked": false,
                         "visible": true,
                         "width": 124.85,
-                        "x": 974.57,
+                        "x": 982.57,
                         "y": 67.09
                     },
-                    "id": 29,
+                    "id": 30,
                     "macros": {},
                     "name": "Rev cut 16",
                     "plugins": [],
@@ -2110,10 +2205,10 @@
                         "locked": false,
                         "visible": true,
                         "width": 124.85,
-                        "x": 1028.57,
+                        "x": 1034.57,
                         "y": 67.09
                     },
-                    "id": 30,
+                    "id": 31,
                     "macros": {},
                     "name": "Rev cut 17",
                     "plugins": [],
@@ -2179,10 +2274,10 @@
                         "locked": false,
                         "visible": true,
                         "width": 124.85,
-                        "x": 1082.57,
+                        "x": 1086.57,
                         "y": 67.09
                     },
-                    "id": 31,
+                    "id": 32,
                     "macros": {},
                     "name": "Rev cut 18",
                     "plugins": [],
@@ -2248,10 +2343,10 @@
                         "locked": false,
                         "visible": true,
                         "width": 124.85,
-                        "x": 1136.57,
+                        "x": 1138.57,
                         "y": 67.09
                     },
-                    "id": 32,
+                    "id": 33,
                     "macros": {},
                     "name": "Rev cut 19",
                     "plugins": [],
@@ -2320,7 +2415,7 @@
                         "x": 1190.57,
                         "y": 67.09
                     },
-                    "id": 33,
+                    "id": 34,
                     "macros": {},
                     "name": "Rev cut 20",
                     "plugins": [],
@@ -2393,11 +2488,11 @@
                         "height": 124,
                         "locked": false,
                         "visible": false,
-                        "width": 1090,
-                        "x": 170,
+                        "width": 1050,
+                        "x": 210,
                         "y": 16
                     },
-                    "id": 34,
+                    "id": 35,
                     "macros": {},
                     "name": "Pit banner",
                     "plugins": [],
@@ -2462,11 +2557,11 @@
                         "height": 124,
                         "locked": false,
                         "visible": false,
-                        "width": 600,
-                        "x": 200,
+                        "width": 560,
+                        "x": 240,
                         "y": 16
                     },
-                    "id": 35,
+                    "id": 36,
                     "macros": {},
                     "name": "Pit label",
                     "plugins": [],
@@ -2568,7 +2663,7 @@
                         "x": 820,
                         "y": 16
                     },
-                    "id": 36,
+                    "id": 37,
                     "macros": {},
                     "name": "Pit speed",
                     "plugins": [],
@@ -2663,7 +2758,7 @@
                         "x": 20,
                         "y": 160
                     },
-                    "id": 37,
+                    "id": 38,
                     "macros": {},
                     "name": "LAP TIME bg",
                     "plugins": [],
@@ -2732,7 +2827,7 @@
                         "x": 461.48,
                         "y": 151.48
                     },
-                    "id": 38,
+                    "id": 39,
                     "macros": {},
                     "name": "LAP TIME cut",
                     "plugins": [],
@@ -2801,7 +2896,7 @@
                         "x": 20,
                         "y": 160
                     },
-                    "id": 39,
+                    "id": 40,
                     "macros": {},
                     "name": "LAP TIME bar",
                     "plugins": [],
@@ -2862,7 +2957,7 @@
                         "x": 40,
                         "y": 168
                     },
-                    "id": 40,
+                    "id": 41,
                     "macros": {},
                     "name": "LAP TIME label",
                     "plugins": [],
@@ -2957,7 +3052,7 @@
                         "x": 40,
                         "y": 190
                     },
-                    "id": 41,
+                    "id": 42,
                     "macros": {},
                     "name": "LAP TIME value",
                     "plugins": [],
@@ -3052,7 +3147,7 @@
                         "x": 20,
                         "y": 290
                     },
-                    "id": 42,
+                    "id": 43,
                     "macros": {},
                     "name": "PREDICTED bg",
                     "plugins": [],
@@ -3121,7 +3216,7 @@
                         "x": 461.48,
                         "y": 281.48
                     },
-                    "id": 43,
+                    "id": 44,
                     "macros": {},
                     "name": "PREDICTED cut",
                     "plugins": [],
@@ -3190,7 +3285,7 @@
                         "x": 20,
                         "y": 290
                     },
-                    "id": 44,
+                    "id": 45,
                     "macros": {},
                     "name": "PREDICTED bar",
                     "plugins": [],
@@ -3251,7 +3346,7 @@
                         "x": 40,
                         "y": 298
                     },
-                    "id": 45,
+                    "id": 46,
                     "macros": {},
                     "name": "PREDICTED label",
                     "plugins": [],
@@ -3346,7 +3441,7 @@
                         "x": 40,
                         "y": 320
                     },
-                    "id": 46,
+                    "id": 47,
                     "macros": {},
                     "name": "PREDICTED value",
                     "plugins": [],
@@ -3364,6 +3459,188 @@
                         "paddingRight": 0,
                         "paddingTop": 0,
                         "text": "1:47.808",
+                        "verticalAlignment": "AlignCenter",
+                        "wrapText": false
+                    },
+                    "textEffect": {
+                        "shadowBlur": 0,
+                        "shadowColor": {
+                            "color": "#00000000",
+                            "type": "SOLID"
+                        },
+                        "shadowDepth": 0,
+                        "shadowDirection": 0
+                    },
+                    "type": "Text.qml"
+                },
+                {
+                    "actions": {},
+                    "binding": {},
+                    "borderStyle": {
+                        "allBorders": 0,
+                        "allCornerRadius": 0,
+                        "borderColor": {
+                            "color": "#00000000",
+                            "type": "SOLID"
+                        },
+                        "bordersBottom": 0,
+                        "bordersLeft": 0,
+                        "bordersRight": 0,
+                        "bordersTop": 0,
+                        "radiusBottomLeft": 0,
+                        "radiusBottomRight": 0,
+                        "radiusTopLeft": 0,
+                        "radiusTopRight": 0
+                    },
+                    "children": [],
+                    "effect": {
+                        "blinkDelay": 250,
+                        "blinkEnabled": false,
+                        "blurRadius": 0,
+                        "gravitySensorEnabled": false,
+                        "opacity": 100,
+                        "outerShadow": {
+                            "blur": 0,
+                            "color": {
+                                "color": "#00000000",
+                                "type": "SOLID"
+                            },
+                            "depth": 0,
+                            "direction": 0
+                        },
+                        "rotation": 0
+                    },
+                    "general": {
+                        "backgroundColor": {
+                            "color": "#00000000",
+                            "type": "SOLID"
+                        },
+                        "borderColor": {
+                            "color": "#00000000",
+                            "type": "SOLID"
+                        },
+                        "borderRadius": 0,
+                        "borderWidth": 0,
+                        "height": 26,
+                        "locked": false,
+                        "visible": true,
+                        "width": 120,
+                        "x": 330,
+                        "y": 168
+                    },
+                    "id": 48,
+                    "macros": {},
+                    "name": "LAP label",
+                    "plugins": [],
+                    "text": {
+                        "fontColor": {
+                            "color": "#FF8E9885",
+                            "type": "SOLID"
+                        },
+                        "fontFamily": "Lato",
+                        "fontSize": 22,
+                        "fontWeight": 500,
+                        "horizontalAlignment": "AlignRight",
+                        "paddingBottom": 0,
+                        "paddingLeft": 0,
+                        "paddingRight": 0,
+                        "paddingTop": 0,
+                        "text": "LAP",
+                        "verticalAlignment": "AlignCenter",
+                        "wrapText": false
+                    },
+                    "textEffect": {
+                        "shadowBlur": 0,
+                        "shadowColor": {
+                            "color": "#00000000",
+                            "type": "SOLID"
+                        },
+                        "shadowDepth": 0,
+                        "shadowDirection": 0
+                    },
+                    "type": "Text.qml"
+                },
+                {
+                    "actions": {},
+                    "binding": {
+                        "text.text": {
+                            "methods": [
+                                "(function(){var l=(function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/CurrentLap\").value),n=(function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/CurrentLapCount\").value); if(!l)return \"-\"; return n>0?(l+\"/\"+n):(\"\"+l);})()",
+                                "_result"
+                            ],
+                            "type": "METHOD_CHAINING"
+                        }
+                    },
+                    "borderStyle": {
+                        "allBorders": 0,
+                        "allCornerRadius": 0,
+                        "borderColor": {
+                            "color": "#00000000",
+                            "type": "SOLID"
+                        },
+                        "bordersBottom": 0,
+                        "bordersLeft": 0,
+                        "bordersRight": 0,
+                        "bordersTop": 0,
+                        "radiusBottomLeft": 0,
+                        "radiusBottomRight": 0,
+                        "radiusTopLeft": 0,
+                        "radiusTopRight": 0
+                    },
+                    "children": [],
+                    "effect": {
+                        "blinkDelay": 250,
+                        "blinkEnabled": false,
+                        "blurRadius": 0,
+                        "gravitySensorEnabled": false,
+                        "opacity": 100,
+                        "outerShadow": {
+                            "blur": 0,
+                            "color": {
+                                "color": "#00000000",
+                                "type": "SOLID"
+                            },
+                            "depth": 0,
+                            "direction": 0
+                        },
+                        "rotation": 0
+                    },
+                    "general": {
+                        "backgroundColor": {
+                            "color": "#00000000",
+                            "type": "SOLID"
+                        },
+                        "borderColor": {
+                            "color": "#00000000",
+                            "type": "SOLID"
+                        },
+                        "borderRadius": 0,
+                        "borderWidth": 0,
+                        "height": 50,
+                        "locked": false,
+                        "visible": true,
+                        "width": 160,
+                        "x": 290,
+                        "y": 220
+                    },
+                    "id": 49,
+                    "macros": {},
+                    "name": "LAP value",
+                    "plugins": [],
+                    "text": {
+                        "fontColor": {
+                            "color": "#FF74D600",
+                            "type": "SOLID"
+                        },
+                        "fontFamily": "Lato",
+                        "fontSize": 42,
+                        "fontWeight": 500,
+                        "horizontalAlignment": "AlignRight",
+                        "paddingBottom": 0,
+                        "paddingLeft": 0,
+                        "paddingRight": 0,
+                        "paddingTop": 0,
+                        "text": "7/24",
                         "verticalAlignment": "AlignCenter",
                         "wrapText": false
                     },
@@ -3441,7 +3718,7 @@
                         "x": 20,
                         "y": 420
                     },
-                    "id": 47,
+                    "id": 50,
                     "macros": {},
                     "name": "DELTA bg",
                     "plugins": [],
@@ -3510,7 +3787,7 @@
                         "x": 461.48,
                         "y": 411.48
                     },
-                    "id": 48,
+                    "id": 51,
                     "macros": {},
                     "name": "DELTA cut",
                     "plugins": [],
@@ -3587,7 +3864,7 @@
                         "x": 20,
                         "y": 420
                     },
-                    "id": 49,
+                    "id": 52,
                     "macros": {},
                     "name": "DELTA bar",
                     "plugins": [],
@@ -3648,7 +3925,7 @@
                         "x": 40,
                         "y": 428
                     },
-                    "id": 50,
+                    "id": 53,
                     "macros": {},
                     "name": "DELTA label",
                     "plugins": [],
@@ -3750,7 +4027,7 @@
                         "x": 40,
                         "y": 450
                     },
-                    "id": 51,
+                    "id": 54,
                     "macros": {},
                     "name": "DELTA value",
                     "plugins": [],
@@ -3845,7 +4122,7 @@
                         "x": 563,
                         "y": 158
                     },
-                    "id": 52,
+                    "id": 55,
                     "macros": {},
                     "name": "Hex stroke c",
                     "plugins": [],
@@ -3914,7 +4191,7 @@
                         "x": 513.95,
                         "y": 186.25
                     },
-                    "id": 53,
+                    "id": 56,
                     "macros": {},
                     "name": "Hex stroke L t0",
                     "plugins": [],
@@ -3983,7 +4260,7 @@
                         "x": 513.95,
                         "y": 242.86
                     },
-                    "id": 54,
+                    "id": 57,
                     "macros": {},
                     "name": "Hex stroke L t1",
                     "plugins": [],
@@ -4052,7 +4329,7 @@
                         "x": 635.62,
                         "y": 186.25
                     },
-                    "id": 55,
+                    "id": 58,
                     "macros": {},
                     "name": "Hex stroke R t0",
                     "plugins": [],
@@ -4121,7 +4398,7 @@
                         "x": 635.62,
                         "y": 242.86
                     },
-                    "id": 56,
+                    "id": 59,
                     "macros": {},
                     "name": "Hex stroke R t1",
                     "plugins": [],
@@ -4190,7 +4467,7 @@
                         "x": 565,
                         "y": 162
                     },
-                    "id": 57,
+                    "id": 60,
                     "macros": {},
                     "name": "Hex fill c",
                     "plugins": [],
@@ -4259,7 +4536,7 @@
                         "x": 517.99,
                         "y": 189.25
                     },
-                    "id": 58,
+                    "id": 61,
                     "macros": {},
                     "name": "Hex fill L t0",
                     "plugins": [],
@@ -4328,7 +4605,7 @@
                         "x": 517.99,
                         "y": 243.86
                     },
-                    "id": 59,
+                    "id": 62,
                     "macros": {},
                     "name": "Hex fill L t1",
                     "plugins": [],
@@ -4397,7 +4674,7 @@
                         "x": 636.19,
                         "y": 189.25
                     },
-                    "id": 60,
+                    "id": 63,
                     "macros": {},
                     "name": "Hex fill R t0",
                     "plugins": [],
@@ -4466,7 +4743,7 @@
                         "x": 636.19,
                         "y": 243.86
                     },
-                    "id": 61,
+                    "id": 64,
                     "macros": {},
                     "name": "Hex fill R t1",
                     "plugins": [],
@@ -4535,7 +4812,7 @@
                         "x": 572,
                         "y": 173
                     },
-                    "id": 62,
+                    "id": 65,
                     "macros": {},
                     "name": "Hex inner line c",
                     "plugins": [],
@@ -4604,7 +4881,7 @@
                         "x": 529.1,
                         "y": 197.5
                     },
-                    "id": 63,
+                    "id": 66,
                     "macros": {},
                     "name": "Hex inner line L t0",
                     "plugins": [],
@@ -4673,7 +4950,7 @@
                         "x": 529.1,
                         "y": 246.6
                     },
-                    "id": 64,
+                    "id": 67,
                     "macros": {},
                     "name": "Hex inner line L t1",
                     "plugins": [],
@@ -4742,7 +5019,7 @@
                         "x": 637.77,
                         "y": 197.5
                     },
-                    "id": 65,
+                    "id": 68,
                     "macros": {},
                     "name": "Hex inner line R t0",
                     "plugins": [],
@@ -4811,7 +5088,7 @@
                         "x": 637.77,
                         "y": 246.6
                     },
-                    "id": 66,
+                    "id": 69,
                     "macros": {},
                     "name": "Hex inner line R t1",
                     "plugins": [],
@@ -4880,7 +5157,7 @@
                         "x": 573,
                         "y": 175
                     },
-                    "id": 67,
+                    "id": 70,
                     "macros": {},
                     "name": "Hex inner fill c",
                     "plugins": [],
@@ -4949,7 +5226,7 @@
                         "x": 531.12,
                         "y": 199
                     },
-                    "id": 68,
+                    "id": 71,
                     "macros": {},
                     "name": "Hex inner fill L t0",
                     "plugins": [],
@@ -5018,7 +5295,7 @@
                         "x": 531.12,
                         "y": 247.1
                     },
-                    "id": 69,
+                    "id": 72,
                     "macros": {},
                     "name": "Hex inner fill L t1",
                     "plugins": [],
@@ -5087,7 +5364,7 @@
                         "x": 638.06,
                         "y": 199
                     },
-                    "id": 70,
+                    "id": 73,
                     "macros": {},
                     "name": "Hex inner fill R t0",
                     "plugins": [],
@@ -5156,7 +5433,7 @@
                         "x": 638.06,
                         "y": 247.1
                     },
-                    "id": 71,
+                    "id": 74,
                     "macros": {},
                     "name": "Hex inner fill R t1",
                     "plugins": [],
@@ -5232,7 +5509,7 @@
                         "x": 500,
                         "y": 160
                     },
-                    "id": 72,
+                    "id": 75,
                     "macros": {},
                     "name": "Gear",
                     "plugins": [],
@@ -5327,7 +5604,7 @@
                         "x": 500,
                         "y": 160
                     },
-                    "id": 73,
+                    "id": 76,
                     "macros": {},
                     "name": "Gear neutral",
                     "plugins": [],
@@ -5422,7 +5699,7 @@
                         "x": 570,
                         "y": 338
                     },
-                    "id": 74,
+                    "id": 77,
                     "macros": {},
                     "name": "Fuel warning yellow",
                     "plugins": [],
@@ -5517,7 +5794,7 @@
                         "x": 570,
                         "y": 338
                     },
-                    "id": 75,
+                    "id": 78,
                     "macros": {},
                     "name": "Fuel warning red",
                     "plugins": [],
@@ -5612,7 +5889,7 @@
                         "x": 564,
                         "y": 390
                     },
-                    "id": 76,
+                    "id": 79,
                     "macros": {},
                     "name": "Flag 0",
                     "plugins": [],
@@ -5681,7 +5958,7 @@
                         "x": 617,
                         "y": 390
                     },
-                    "id": 77,
+                    "id": 80,
                     "macros": {},
                     "name": "Flag 1",
                     "plugins": [],
@@ -5750,7 +6027,7 @@
                         "x": 663,
                         "y": 390
                     },
-                    "id": 78,
+                    "id": 81,
                     "macros": {},
                     "name": "Flag 2",
                     "plugins": [],
@@ -5819,7 +6096,7 @@
                         "x": 549.46,
                         "y": 396.5
                     },
-                    "id": 79,
+                    "id": 82,
                     "macros": {},
                     "name": "Flag cut L",
                     "plugins": [],
@@ -5888,7 +6165,7 @@
                         "x": 697.45,
                         "y": 396.5
                     },
-                    "id": 80,
+                    "id": 83,
                     "macros": {},
                     "name": "Flag cut R",
                     "plugins": [],
@@ -5957,7 +6234,7 @@
                         "x": 490,
                         "y": 420
                     },
-                    "id": 81,
+                    "id": 84,
                     "macros": {},
                     "name": "Speed bg",
                     "plugins": [],
@@ -6026,7 +6303,7 @@
                         "x": 490,
                         "y": 420
                     },
-                    "id": 82,
+                    "id": 85,
                     "macros": {},
                     "name": "Speed accent",
                     "plugins": [],
@@ -6095,7 +6372,7 @@
                         "x": 781.48,
                         "y": 411.48
                     },
-                    "id": 83,
+                    "id": 86,
                     "macros": {},
                     "name": "Speed cut",
                     "plugins": [],
@@ -6156,7 +6433,7 @@
                         "x": 506,
                         "y": 428
                     },
-                    "id": 84,
+                    "id": 87,
                     "macros": {},
                     "name": "Speed label",
                     "plugins": [],
@@ -6251,7 +6528,7 @@
                         "x": 490,
                         "y": 446
                     },
-                    "id": 85,
+                    "id": 88,
                     "macros": {},
                     "name": "Speed",
                     "plugins": [],
@@ -6346,7 +6623,7 @@
                         "x": 810,
                         "y": 160
                     },
-                    "id": 86,
+                    "id": 89,
                     "macros": {},
                     "name": "FUEL / LAP bg",
                     "plugins": [],
@@ -6415,7 +6692,7 @@
                         "x": 810,
                         "y": 160
                     },
-                    "id": 87,
+                    "id": 90,
                     "macros": {},
                     "name": "FUEL / LAP accent",
                     "plugins": [],
@@ -6484,7 +6761,7 @@
                         "x": 1021.48,
                         "y": 151.48
                     },
-                    "id": 88,
+                    "id": 91,
                     "macros": {},
                     "name": "FUEL / LAP cut",
                     "plugins": [],
@@ -6545,7 +6822,7 @@
                         "x": 826,
                         "y": 172
                     },
-                    "id": 89,
+                    "id": 92,
                     "macros": {},
                     "name": "FUEL / LAP label",
                     "plugins": [],
@@ -6640,7 +6917,7 @@
                         "x": 810,
                         "y": 206
                     },
-                    "id": 90,
+                    "id": 93,
                     "macros": {},
                     "name": "FUEL / LAP value",
                     "plugins": [],
@@ -6727,7 +7004,7 @@
                         "x": 810,
                         "y": 300
                     },
-                    "id": 91,
+                    "id": 94,
                     "macros": {},
                     "name": "FUEL / LAP unit",
                     "plugins": [],
@@ -6822,7 +7099,7 @@
                         "x": 1040,
                         "y": 160
                     },
-                    "id": 92,
+                    "id": 95,
                     "macros": {},
                     "name": "LAPS LEFT bg",
                     "plugins": [],
@@ -6899,7 +7176,7 @@
                         "x": 1040,
                         "y": 160
                     },
-                    "id": 93,
+                    "id": 96,
                     "macros": {},
                     "name": "LAPS LEFT accent",
                     "plugins": [],
@@ -6968,7 +7245,7 @@
                         "x": 1251.48,
                         "y": 151.48
                     },
-                    "id": 94,
+                    "id": 97,
                     "macros": {},
                     "name": "LAPS LEFT cut",
                     "plugins": [],
@@ -7029,7 +7306,7 @@
                         "x": 1056,
                         "y": 172
                     },
-                    "id": 95,
+                    "id": 98,
                     "macros": {},
                     "name": "LAPS LEFT label",
                     "plugins": [],
@@ -7131,7 +7408,7 @@
                         "x": 1040,
                         "y": 206
                     },
-                    "id": 96,
+                    "id": 99,
                     "macros": {},
                     "name": "LAPS LEFT value",
                     "plugins": [],
@@ -7218,7 +7495,7 @@
                         "x": 1040,
                         "y": 300
                     },
-                    "id": 97,
+                    "id": 100,
                     "macros": {},
                     "name": "LAPS LEFT unit",
                     "plugins": [],
@@ -7313,7 +7590,7 @@
                         "x": 810,
                         "y": 355
                     },
-                    "id": 98,
+                    "id": 101,
                     "macros": {},
                     "name": "GAP AHEAD bg",
                     "plugins": [],
@@ -7382,7 +7659,7 @@
                         "x": 810,
                         "y": 355
                     },
-                    "id": 99,
+                    "id": 102,
                     "macros": {},
                     "name": "GAP AHEAD accent",
                     "plugins": [],
@@ -7451,7 +7728,7 @@
                         "x": 1021.48,
                         "y": 346.48
                     },
-                    "id": 100,
+                    "id": 103,
                     "macros": {},
                     "name": "GAP AHEAD cut",
                     "plugins": [],
@@ -7512,7 +7789,7 @@
                         "x": 826,
                         "y": 367
                     },
-                    "id": 101,
+                    "id": 104,
                     "macros": {},
                     "name": "GAP AHEAD label",
                     "plugins": [],
@@ -7530,6 +7807,101 @@
                         "paddingRight": 0,
                         "paddingTop": 0,
                         "text": "GAP AHEAD",
+                        "verticalAlignment": "AlignCenter",
+                        "wrapText": false
+                    },
+                    "textEffect": {
+                        "shadowBlur": 0,
+                        "shadowColor": {
+                            "color": "#00000000",
+                            "type": "SOLID"
+                        },
+                        "shadowDepth": 0,
+                        "shadowDirection": 0
+                    },
+                    "type": "Text.qml"
+                },
+                {
+                    "actions": {},
+                    "binding": {
+                        "text.text": {
+                            "methods": [
+                                "(function(){var p=(function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/CurrentPos\").value); return p>1?\"P\"+(p-1):\"\";})()",
+                                "_result"
+                            ],
+                            "type": "METHOD_CHAINING"
+                        }
+                    },
+                    "borderStyle": {
+                        "allBorders": 0,
+                        "allCornerRadius": 0,
+                        "borderColor": {
+                            "color": "#00000000",
+                            "type": "SOLID"
+                        },
+                        "bordersBottom": 0,
+                        "bordersLeft": 0,
+                        "bordersRight": 0,
+                        "bordersTop": 0,
+                        "radiusBottomLeft": 0,
+                        "radiusBottomRight": 0,
+                        "radiusTopLeft": 0,
+                        "radiusTopRight": 0
+                    },
+                    "children": [],
+                    "effect": {
+                        "blinkDelay": 250,
+                        "blinkEnabled": false,
+                        "blurRadius": 0,
+                        "gravitySensorEnabled": false,
+                        "opacity": 100,
+                        "outerShadow": {
+                            "blur": 0,
+                            "color": {
+                                "color": "#00000000",
+                                "type": "SOLID"
+                            },
+                            "depth": 0,
+                            "direction": 0
+                        },
+                        "rotation": 0
+                    },
+                    "general": {
+                        "backgroundColor": {
+                            "color": "#00000000",
+                            "type": "SOLID"
+                        },
+                        "borderColor": {
+                            "color": "#00000000",
+                            "type": "SOLID"
+                        },
+                        "borderRadius": 0,
+                        "borderWidth": 0,
+                        "height": 30,
+                        "locked": false,
+                        "visible": true,
+                        "width": 64,
+                        "x": 950,
+                        "y": 365
+                    },
+                    "id": 105,
+                    "macros": {},
+                    "name": "GAP AHEAD pos",
+                    "plugins": [],
+                    "text": {
+                        "fontColor": {
+                            "color": "#FFF2F4EE",
+                            "type": "SOLID"
+                        },
+                        "fontFamily": "Lato",
+                        "fontSize": 24,
+                        "fontWeight": 500,
+                        "horizontalAlignment": "AlignRight",
+                        "paddingBottom": 0,
+                        "paddingLeft": 0,
+                        "paddingRight": 0,
+                        "paddingTop": 0,
+                        "text": "P3",
                         "verticalAlignment": "AlignCenter",
                         "wrapText": false
                     },
@@ -7607,7 +7979,7 @@
                         "x": 810,
                         "y": 401
                     },
-                    "id": 102,
+                    "id": 106,
                     "macros": {},
                     "name": "GAP AHEAD value",
                     "plugins": [],
@@ -7694,7 +8066,7 @@
                         "x": 810,
                         "y": 495
                     },
-                    "id": 103,
+                    "id": 107,
                     "macros": {},
                     "name": "GAP AHEAD unit",
                     "plugins": [],
@@ -7789,7 +8161,7 @@
                         "x": 1040,
                         "y": 355
                     },
-                    "id": 104,
+                    "id": 108,
                     "macros": {},
                     "name": "GAP BEHIND bg",
                     "plugins": [],
@@ -7858,7 +8230,7 @@
                         "x": 1040,
                         "y": 355
                     },
-                    "id": 105,
+                    "id": 109,
                     "macros": {},
                     "name": "GAP BEHIND accent",
                     "plugins": [],
@@ -7927,7 +8299,7 @@
                         "x": 1251.48,
                         "y": 346.48
                     },
-                    "id": 106,
+                    "id": 110,
                     "macros": {},
                     "name": "GAP BEHIND cut",
                     "plugins": [],
@@ -7988,7 +8360,7 @@
                         "x": 1056,
                         "y": 367
                     },
-                    "id": 107,
+                    "id": 111,
                     "macros": {},
                     "name": "GAP BEHIND label",
                     "plugins": [],
@@ -8006,6 +8378,101 @@
                         "paddingRight": 0,
                         "paddingTop": 0,
                         "text": "GAP BEHIND",
+                        "verticalAlignment": "AlignCenter",
+                        "wrapText": false
+                    },
+                    "textEffect": {
+                        "shadowBlur": 0,
+                        "shadowColor": {
+                            "color": "#00000000",
+                            "type": "SOLID"
+                        },
+                        "shadowDepth": 0,
+                        "shadowDirection": 0
+                    },
+                    "type": "Text.qml"
+                },
+                {
+                    "actions": {},
+                    "binding": {
+                        "text.text": {
+                            "methods": [
+                                "(function(){var p=(function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/CurrentPos\").value),n=(function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/CurrentCarCount\").value); if(!(p>0))return \"\"; if(n>0&&p>=n)return \"\"; return \"P\"+(p+1);})()",
+                                "_result"
+                            ],
+                            "type": "METHOD_CHAINING"
+                        }
+                    },
+                    "borderStyle": {
+                        "allBorders": 0,
+                        "allCornerRadius": 0,
+                        "borderColor": {
+                            "color": "#00000000",
+                            "type": "SOLID"
+                        },
+                        "bordersBottom": 0,
+                        "bordersLeft": 0,
+                        "bordersRight": 0,
+                        "bordersTop": 0,
+                        "radiusBottomLeft": 0,
+                        "radiusBottomRight": 0,
+                        "radiusTopLeft": 0,
+                        "radiusTopRight": 0
+                    },
+                    "children": [],
+                    "effect": {
+                        "blinkDelay": 250,
+                        "blinkEnabled": false,
+                        "blurRadius": 0,
+                        "gravitySensorEnabled": false,
+                        "opacity": 100,
+                        "outerShadow": {
+                            "blur": 0,
+                            "color": {
+                                "color": "#00000000",
+                                "type": "SOLID"
+                            },
+                            "depth": 0,
+                            "direction": 0
+                        },
+                        "rotation": 0
+                    },
+                    "general": {
+                        "backgroundColor": {
+                            "color": "#00000000",
+                            "type": "SOLID"
+                        },
+                        "borderColor": {
+                            "color": "#00000000",
+                            "type": "SOLID"
+                        },
+                        "borderRadius": 0,
+                        "borderWidth": 0,
+                        "height": 30,
+                        "locked": false,
+                        "visible": true,
+                        "width": 64,
+                        "x": 1180,
+                        "y": 365
+                    },
+                    "id": 112,
+                    "macros": {},
+                    "name": "GAP BEHIND pos",
+                    "plugins": [],
+                    "text": {
+                        "fontColor": {
+                            "color": "#FFF2F4EE",
+                            "type": "SOLID"
+                        },
+                        "fontFamily": "Lato",
+                        "fontSize": 24,
+                        "fontWeight": 500,
+                        "horizontalAlignment": "AlignRight",
+                        "paddingBottom": 0,
+                        "paddingLeft": 0,
+                        "paddingRight": 0,
+                        "paddingTop": 0,
+                        "text": "P5",
                         "verticalAlignment": "AlignCenter",
                         "wrapText": false
                     },
@@ -8083,7 +8550,7 @@
                         "x": 1040,
                         "y": 401
                     },
-                    "id": 108,
+                    "id": 113,
                     "macros": {},
                     "name": "GAP BEHIND value",
                     "plugins": [],
@@ -8170,7 +8637,7 @@
                         "x": 1040,
                         "y": 495
                     },
-                    "id": 109,
+                    "id": 114,
                     "macros": {},
                     "name": "GAP BEHIND unit",
                     "plugins": [],
@@ -8265,7 +8732,7 @@
                         "x": 20,
                         "y": 560
                     },
-                    "id": 110,
+                    "id": 115,
                     "macros": {},
                     "name": "TC1 bg",
                     "plugins": [],
@@ -8334,7 +8801,7 @@
                         "x": 20,
                         "y": 560
                     },
-                    "id": 111,
+                    "id": 116,
                     "macros": {},
                     "name": "TC1 accent",
                     "plugins": [],
@@ -8403,7 +8870,7 @@
                         "x": 151.48,
                         "y": 551.48
                     },
-                    "id": 112,
+                    "id": 117,
                     "macros": {},
                     "name": "TC1 cut",
                     "plugins": [],
@@ -8464,7 +8931,7 @@
                         "x": 34,
                         "y": 570
                     },
-                    "id": 113,
+                    "id": 118,
                     "macros": {},
                     "name": "TC1 label",
                     "plugins": [],
@@ -8559,7 +9026,7 @@
                         "x": 20,
                         "y": 592
                     },
-                    "id": 114,
+                    "id": 119,
                     "macros": {},
                     "name": "TC1 value",
                     "plugins": [],
@@ -8654,7 +9121,7 @@
                         "x": 170,
                         "y": 560
                     },
-                    "id": 115,
+                    "id": 120,
                     "macros": {},
                     "name": "TC2 bg",
                     "plugins": [],
@@ -8723,7 +9190,7 @@
                         "x": 170,
                         "y": 560
                     },
-                    "id": 116,
+                    "id": 121,
                     "macros": {},
                     "name": "TC2 accent",
                     "plugins": [],
@@ -8792,7 +9259,7 @@
                         "x": 301.48,
                         "y": 551.48
                     },
-                    "id": 117,
+                    "id": 122,
                     "macros": {},
                     "name": "TC2 cut",
                     "plugins": [],
@@ -8853,7 +9320,7 @@
                         "x": 184,
                         "y": 570
                     },
-                    "id": 118,
+                    "id": 123,
                     "macros": {},
                     "name": "TC2 label",
                     "plugins": [],
@@ -8948,7 +9415,7 @@
                         "x": 170,
                         "y": 592
                     },
-                    "id": 119,
+                    "id": 124,
                     "macros": {},
                     "name": "TC2 value",
                     "plugins": [],
@@ -9043,7 +9510,7 @@
                         "x": 320,
                         "y": 560
                     },
-                    "id": 120,
+                    "id": 125,
                     "macros": {},
                     "name": "ABS bg",
                     "plugins": [],
@@ -9112,7 +9579,7 @@
                         "x": 320,
                         "y": 560
                     },
-                    "id": 121,
+                    "id": 126,
                     "macros": {},
                     "name": "ABS accent",
                     "plugins": [],
@@ -9181,7 +9648,7 @@
                         "x": 461.48,
                         "y": 551.48
                     },
-                    "id": 122,
+                    "id": 127,
                     "macros": {},
                     "name": "ABS cut",
                     "plugins": [],
@@ -9242,7 +9709,7 @@
                         "x": 334,
                         "y": 570
                     },
-                    "id": 123,
+                    "id": 128,
                     "macros": {},
                     "name": "ABS label",
                     "plugins": [],
@@ -9337,7 +9804,7 @@
                         "x": 320,
                         "y": 592
                     },
-                    "id": 124,
+                    "id": 129,
                     "macros": {},
                     "name": "ABS value",
                     "plugins": [],
@@ -9432,7 +9899,7 @@
                         "x": 490,
                         "y": 560
                     },
-                    "id": 125,
+                    "id": 130,
                     "macros": {},
                     "name": "BB bg",
                     "plugins": [],
@@ -9501,7 +9968,7 @@
                         "x": 490,
                         "y": 560
                     },
-                    "id": 126,
+                    "id": 131,
                     "macros": {},
                     "name": "BB accent",
                     "plugins": [],
@@ -9570,7 +10037,7 @@
                         "x": 781.48,
                         "y": 551.48
                     },
-                    "id": 127,
+                    "id": 132,
                     "macros": {},
                     "name": "BB cut",
                     "plugins": [],
@@ -9631,7 +10098,7 @@
                         "x": 504,
                         "y": 570
                     },
-                    "id": 128,
+                    "id": 133,
                     "macros": {},
                     "name": "BB label",
                     "plugins": [],
@@ -9726,7 +10193,7 @@
                         "x": 490,
                         "y": 592
                     },
-                    "id": 129,
+                    "id": 134,
                     "macros": {},
                     "name": "BB value",
                     "plugins": [],
@@ -9821,7 +10288,7 @@
                         "x": 810,
                         "y": 560
                     },
-                    "id": 130,
+                    "id": 135,
                     "macros": {},
                     "name": "MAP bg",
                     "plugins": [],
@@ -9890,7 +10357,7 @@
                         "x": 810,
                         "y": 560
                     },
-                    "id": 131,
+                    "id": 136,
                     "macros": {},
                     "name": "MAP accent",
                     "plugins": [],
@@ -9959,7 +10426,7 @@
                         "x": 941.48,
                         "y": 551.48
                     },
-                    "id": 132,
+                    "id": 137,
                     "macros": {},
                     "name": "MAP cut",
                     "plugins": [],
@@ -10020,7 +10487,7 @@
                         "x": 824,
                         "y": 570
                     },
-                    "id": 133,
+                    "id": 138,
                     "macros": {},
                     "name": "MAP label",
                     "plugins": [],
@@ -10115,7 +10582,7 @@
                         "x": 810,
                         "y": 592
                     },
-                    "id": 134,
+                    "id": 139,
                     "macros": {},
                     "name": "MAP value",
                     "plugins": [],
@@ -10210,7 +10677,7 @@
                         "x": 960,
                         "y": 560
                     },
-                    "id": 135,
+                    "id": 140,
                     "macros": {},
                     "name": "FUEL bg",
                     "plugins": [],
@@ -10279,7 +10746,7 @@
                         "x": 960,
                         "y": 560
                     },
-                    "id": 136,
+                    "id": 141,
                     "macros": {},
                     "name": "FUEL accent",
                     "plugins": [],
@@ -10348,7 +10815,7 @@
                         "x": 1251.48,
                         "y": 551.48
                     },
-                    "id": 137,
+                    "id": 142,
                     "macros": {},
                     "name": "FUEL cut",
                     "plugins": [],
@@ -10409,7 +10876,7 @@
                         "x": 974,
                         "y": 570
                     },
-                    "id": 138,
+                    "id": 143,
                     "macros": {},
                     "name": "FUEL label",
                     "plugins": [],
@@ -10504,7 +10971,7 @@
                         "x": 960,
                         "y": 592
                     },
-                    "id": 139,
+                    "id": 144,
                     "macros": {},
                     "name": "FUEL value",
                     "plugins": [],
@@ -10541,14 +11008,14 @@
                     "binding": {
                         "general.backgroundColor": {
                             "methods": [
-                                "(function(){if((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/RedFlag\").value)>0)return \"#F4221F\"; if((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/Flag_Black\").value)>0)return \"#F2F4EE\"; if((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/Flag_Orange\").value)>0)return \"#FF7A00\"; if((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/YellowFlag\").value)>0)return \"#FFC20E\"; if((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/BlueFlag\").value)>0)return \"#2F7BFF\"; if((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/WhiteFlag\").value)>0)return \"#F2F4EE\"; if((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/Flag_Checkered\").value)>0)return \"#F2F4EE\"; return \"#000000\";})()",
+                                "(function(){if(((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/RedFlag\").value)>0))return \"#F4221F\"; if(((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/Flag_Black\").value)>0))return \"#F2F4EE\"; if(((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/Flag_Orange\").value)>0))return \"#FF7A00\"; if(((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/YellowFlag\").value)>0))return \"#FFC20E\"; if(((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/BlueFlag\").value)>0))return \"#2F7BFF\"; if(((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/WhiteFlag\").value)>0))return \"#F2F4EE\"; if(((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/Flag_Checkered\").value)>0))return \"#F2F4EE\"; if(((function(){var on=(function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/GreenFlag\").value)>0; try{var g=(function(){return this;})()||{}; var G=g.__cnGreen||(g.__cnGreen={was:false,t:0}); var now=Date.now(); if(on&&!G.was)G.t=now; G.was=on; return on&&(now-G.t)<6000;}catch(e){return on;}})()))return \"#74D600\"; return \"#000000\";})()",
                                 "_result"
                             ],
                             "type": "METHOD_CHAINING"
                         },
                         "general.visible": {
                             "methods": [
-                                "(((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/RedFlag\").value) > 0 || (function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/Flag_Black\").value) > 0 || (function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/Flag_Orange\").value) > 0 || (function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/YellowFlag\").value) > 0 || (function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/BlueFlag\").value) > 0 || (function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/WhiteFlag\").value) > 0 || (function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/Flag_Checkered\").value) > 0) ? 1 : 0) ? 1 : 0",
+                                "((((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/RedFlag\").value)>0) || ((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/Flag_Black\").value)>0) || ((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/Flag_Orange\").value)>0) || ((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/YellowFlag\").value)>0) || ((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/BlueFlag\").value)>0) || ((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/WhiteFlag\").value)>0) || ((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/Flag_Checkered\").value)>0) || ((function(){var on=(function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/GreenFlag\").value)>0; try{var g=(function(){return this;})()||{}; var G=g.__cnGreen||(g.__cnGreen={was:false,t:0}); var now=Date.now(); if(on&&!G.was)G.t=now; G.was=on; return on&&(now-G.t)<6000;}catch(e){return on;}})())) ? 1 : 0) ? 1 : 0",
                                 "_result"
                             ],
                             "type": "METHOD_CHAINING"
@@ -10614,7 +11081,7 @@
                         "x": 0,
                         "y": 0
                     },
-                    "id": 140,
+                    "id": 145,
                     "macros": {},
                     "name": "Flag frame top",
                     "plugins": [],
@@ -10625,14 +11092,14 @@
                     "binding": {
                         "general.backgroundColor": {
                             "methods": [
-                                "(function(){if((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/RedFlag\").value)>0)return \"#F4221F\"; if((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/Flag_Black\").value)>0)return \"#F2F4EE\"; if((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/Flag_Orange\").value)>0)return \"#FF7A00\"; if((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/YellowFlag\").value)>0)return \"#FFC20E\"; if((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/BlueFlag\").value)>0)return \"#2F7BFF\"; if((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/WhiteFlag\").value)>0)return \"#F2F4EE\"; if((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/Flag_Checkered\").value)>0)return \"#F2F4EE\"; return \"#000000\";})()",
+                                "(function(){if(((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/RedFlag\").value)>0))return \"#F4221F\"; if(((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/Flag_Black\").value)>0))return \"#F2F4EE\"; if(((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/Flag_Orange\").value)>0))return \"#FF7A00\"; if(((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/YellowFlag\").value)>0))return \"#FFC20E\"; if(((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/BlueFlag\").value)>0))return \"#2F7BFF\"; if(((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/WhiteFlag\").value)>0))return \"#F2F4EE\"; if(((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/Flag_Checkered\").value)>0))return \"#F2F4EE\"; if(((function(){var on=(function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/GreenFlag\").value)>0; try{var g=(function(){return this;})()||{}; var G=g.__cnGreen||(g.__cnGreen={was:false,t:0}); var now=Date.now(); if(on&&!G.was)G.t=now; G.was=on; return on&&(now-G.t)<6000;}catch(e){return on;}})()))return \"#74D600\"; return \"#000000\";})()",
                                 "_result"
                             ],
                             "type": "METHOD_CHAINING"
                         },
                         "general.visible": {
                             "methods": [
-                                "(((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/RedFlag\").value) > 0 || (function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/Flag_Black\").value) > 0 || (function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/Flag_Orange\").value) > 0 || (function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/YellowFlag\").value) > 0 || (function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/BlueFlag\").value) > 0 || (function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/WhiteFlag\").value) > 0 || (function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/Flag_Checkered\").value) > 0) ? 1 : 0) ? 1 : 0",
+                                "((((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/RedFlag\").value)>0) || ((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/Flag_Black\").value)>0) || ((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/Flag_Orange\").value)>0) || ((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/YellowFlag\").value)>0) || ((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/BlueFlag\").value)>0) || ((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/WhiteFlag\").value)>0) || ((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/Flag_Checkered\").value)>0) || ((function(){var on=(function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/GreenFlag\").value)>0; try{var g=(function(){return this;})()||{}; var G=g.__cnGreen||(g.__cnGreen={was:false,t:0}); var now=Date.now(); if(on&&!G.was)G.t=now; G.was=on; return on&&(now-G.t)<6000;}catch(e){return on;}})())) ? 1 : 0) ? 1 : 0",
                                 "_result"
                             ],
                             "type": "METHOD_CHAINING"
@@ -10698,7 +11165,7 @@
                         "x": 0,
                         "y": 712
                     },
-                    "id": 141,
+                    "id": 146,
                     "macros": {},
                     "name": "Flag frame bottom",
                     "plugins": [],
@@ -10709,14 +11176,14 @@
                     "binding": {
                         "general.backgroundColor": {
                             "methods": [
-                                "(function(){if((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/RedFlag\").value)>0)return \"#F4221F\"; if((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/Flag_Black\").value)>0)return \"#F2F4EE\"; if((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/Flag_Orange\").value)>0)return \"#FF7A00\"; if((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/YellowFlag\").value)>0)return \"#FFC20E\"; if((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/BlueFlag\").value)>0)return \"#2F7BFF\"; if((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/WhiteFlag\").value)>0)return \"#F2F4EE\"; if((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/Flag_Checkered\").value)>0)return \"#F2F4EE\"; return \"#000000\";})()",
+                                "(function(){if(((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/RedFlag\").value)>0))return \"#F4221F\"; if(((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/Flag_Black\").value)>0))return \"#F2F4EE\"; if(((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/Flag_Orange\").value)>0))return \"#FF7A00\"; if(((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/YellowFlag\").value)>0))return \"#FFC20E\"; if(((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/BlueFlag\").value)>0))return \"#2F7BFF\"; if(((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/WhiteFlag\").value)>0))return \"#F2F4EE\"; if(((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/Flag_Checkered\").value)>0))return \"#F2F4EE\"; if(((function(){var on=(function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/GreenFlag\").value)>0; try{var g=(function(){return this;})()||{}; var G=g.__cnGreen||(g.__cnGreen={was:false,t:0}); var now=Date.now(); if(on&&!G.was)G.t=now; G.was=on; return on&&(now-G.t)<6000;}catch(e){return on;}})()))return \"#74D600\"; return \"#000000\";})()",
                                 "_result"
                             ],
                             "type": "METHOD_CHAINING"
                         },
                         "general.visible": {
                             "methods": [
-                                "(((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/RedFlag\").value) > 0 || (function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/Flag_Black\").value) > 0 || (function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/Flag_Orange\").value) > 0 || (function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/YellowFlag\").value) > 0 || (function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/BlueFlag\").value) > 0 || (function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/WhiteFlag\").value) > 0 || (function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/Flag_Checkered\").value) > 0) ? 1 : 0) ? 1 : 0",
+                                "((((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/RedFlag\").value)>0) || ((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/Flag_Black\").value)>0) || ((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/Flag_Orange\").value)>0) || ((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/YellowFlag\").value)>0) || ((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/BlueFlag\").value)>0) || ((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/WhiteFlag\").value)>0) || ((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/Flag_Checkered\").value)>0) || ((function(){var on=(function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/GreenFlag\").value)>0; try{var g=(function(){return this;})()||{}; var G=g.__cnGreen||(g.__cnGreen={was:false,t:0}); var now=Date.now(); if(on&&!G.was)G.t=now; G.was=on; return on&&(now-G.t)<6000;}catch(e){return on;}})())) ? 1 : 0) ? 1 : 0",
                                 "_result"
                             ],
                             "type": "METHOD_CHAINING"
@@ -10782,7 +11249,7 @@
                         "x": 0,
                         "y": 0
                     },
-                    "id": 142,
+                    "id": 147,
                     "macros": {},
                     "name": "Flag frame left",
                     "plugins": [],
@@ -10793,14 +11260,14 @@
                     "binding": {
                         "general.backgroundColor": {
                             "methods": [
-                                "(function(){if((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/RedFlag\").value)>0)return \"#F4221F\"; if((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/Flag_Black\").value)>0)return \"#F2F4EE\"; if((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/Flag_Orange\").value)>0)return \"#FF7A00\"; if((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/YellowFlag\").value)>0)return \"#FFC20E\"; if((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/BlueFlag\").value)>0)return \"#2F7BFF\"; if((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/WhiteFlag\").value)>0)return \"#F2F4EE\"; if((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/Flag_Checkered\").value)>0)return \"#F2F4EE\"; return \"#000000\";})()",
+                                "(function(){if(((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/RedFlag\").value)>0))return \"#F4221F\"; if(((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/Flag_Black\").value)>0))return \"#F2F4EE\"; if(((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/Flag_Orange\").value)>0))return \"#FF7A00\"; if(((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/YellowFlag\").value)>0))return \"#FFC20E\"; if(((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/BlueFlag\").value)>0))return \"#2F7BFF\"; if(((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/WhiteFlag\").value)>0))return \"#F2F4EE\"; if(((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/Flag_Checkered\").value)>0))return \"#F2F4EE\"; if(((function(){var on=(function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/GreenFlag\").value)>0; try{var g=(function(){return this;})()||{}; var G=g.__cnGreen||(g.__cnGreen={was:false,t:0}); var now=Date.now(); if(on&&!G.was)G.t=now; G.was=on; return on&&(now-G.t)<6000;}catch(e){return on;}})()))return \"#74D600\"; return \"#000000\";})()",
                                 "_result"
                             ],
                             "type": "METHOD_CHAINING"
                         },
                         "general.visible": {
                             "methods": [
-                                "(((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/RedFlag\").value) > 0 || (function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/Flag_Black\").value) > 0 || (function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/Flag_Orange\").value) > 0 || (function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/YellowFlag\").value) > 0 || (function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/BlueFlag\").value) > 0 || (function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/WhiteFlag\").value) > 0 || (function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/Flag_Checkered\").value) > 0) ? 1 : 0) ? 1 : 0",
+                                "((((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/RedFlag\").value)>0) || ((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/Flag_Black\").value)>0) || ((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/Flag_Orange\").value)>0) || ((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/YellowFlag\").value)>0) || ((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/BlueFlag\").value)>0) || ((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/WhiteFlag\").value)>0) || ((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/Flag_Checkered\").value)>0) || ((function(){var on=(function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/GreenFlag\").value)>0; try{var g=(function(){return this;})()||{}; var G=g.__cnGreen||(g.__cnGreen={was:false,t:0}); var now=Date.now(); if(on&&!G.was)G.t=now; G.was=on; return on&&(now-G.t)<6000;}catch(e){return on;}})())) ? 1 : 0) ? 1 : 0",
                                 "_result"
                             ],
                             "type": "METHOD_CHAINING"
@@ -10866,7 +11333,7 @@
                         "x": 1272,
                         "y": 0
                     },
-                    "id": 143,
+                    "id": 148,
                     "macros": {},
                     "name": "Flag frame right",
                     "plugins": [],
@@ -10877,21 +11344,21 @@
                     "binding": {
                         "general.visible": {
                             "methods": [
-                                "(((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/RedFlag\").value) > 0 || (function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/Flag_Black\").value) > 0 || (function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/Flag_Orange\").value) > 0 || (function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/YellowFlag\").value) > 0 || (function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/BlueFlag\").value) > 0 || (function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/WhiteFlag\").value) > 0 || (function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/Flag_Checkered\").value) > 0) ? 1 : 0) ? 1 : 0",
+                                "((((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/RedFlag\").value)>0) || ((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/Flag_Black\").value)>0) || ((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/Flag_Orange\").value)>0) || ((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/YellowFlag\").value)>0) || ((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/BlueFlag\").value)>0) || ((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/WhiteFlag\").value)>0) || ((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/Flag_Checkered\").value)>0) || ((function(){var on=(function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/GreenFlag\").value)>0; try{var g=(function(){return this;})()||{}; var G=g.__cnGreen||(g.__cnGreen={was:false,t:0}); var now=Date.now(); if(on&&!G.was)G.t=now; G.was=on; return on&&(now-G.t)<6000;}catch(e){return on;}})())) ? 1 : 0) ? 1 : 0",
                                 "_result"
                             ],
                             "type": "METHOD_CHAINING"
                         },
                         "text.fontColor": {
                             "methods": [
-                                "(function(){if((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/RedFlag\").value)>0)return \"#F4221F\"; if((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/Flag_Black\").value)>0)return \"#F2F4EE\"; if((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/Flag_Orange\").value)>0)return \"#FF7A00\"; if((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/YellowFlag\").value)>0)return \"#FFC20E\"; if((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/BlueFlag\").value)>0)return \"#2F7BFF\"; if((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/WhiteFlag\").value)>0)return \"#F2F4EE\"; if((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/Flag_Checkered\").value)>0)return \"#F2F4EE\"; return \"#000000\";})()",
+                                "(function(){if(((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/RedFlag\").value)>0))return \"#F4221F\"; if(((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/Flag_Black\").value)>0))return \"#F2F4EE\"; if(((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/Flag_Orange\").value)>0))return \"#FF7A00\"; if(((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/YellowFlag\").value)>0))return \"#FFC20E\"; if(((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/BlueFlag\").value)>0))return \"#2F7BFF\"; if(((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/WhiteFlag\").value)>0))return \"#F2F4EE\"; if(((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/Flag_Checkered\").value)>0))return \"#F2F4EE\"; if(((function(){var on=(function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/GreenFlag\").value)>0; try{var g=(function(){return this;})()||{}; var G=g.__cnGreen||(g.__cnGreen={was:false,t:0}); var now=Date.now(); if(on&&!G.was)G.t=now; G.was=on; return on&&(now-G.t)<6000;}catch(e){return on;}})()))return \"#74D600\"; return \"#000000\";})()",
                                 "_result"
                             ],
                             "type": "METHOD_CHAINING"
                         },
                         "text.text": {
                             "methods": [
-                                "(function(){if((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/RedFlag\").value)>0)return \"RED FLAG\"; if((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/Flag_Black\").value)>0)return \"BLACK FLAG\"; if((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/Flag_Orange\").value)>0)return \"MEATBALL\"; if((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/YellowFlag\").value)>0)return \"YELLOW FLAG\"; if((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/BlueFlag\").value)>0)return \"BLUE FLAG\"; if((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/WhiteFlag\").value)>0)return \"WHITE FLAG\"; if((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/Flag_Checkered\").value)>0)return \"CHEQUERED\"; return \"\";})()",
+                                "(function(){if(((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/RedFlag\").value)>0))return \"RED FLAG\"; if(((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/Flag_Black\").value)>0))return \"BLACK FLAG\"; if(((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/Flag_Orange\").value)>0))return \"MEATBALL\"; if(((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/YellowFlag\").value)>0))return \"YELLOW FLAG\"; if(((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/BlueFlag\").value)>0))return \"BLUE FLAG\"; if(((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/WhiteFlag\").value)>0))return \"WHITE FLAG\"; if(((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/Flag_Checkered\").value)>0))return \"CHEQUERED\"; if(((function(){var on=(function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/GreenFlag\").value)>0; try{var g=(function(){return this;})()||{}; var G=g.__cnGreen||(g.__cnGreen={was:false,t:0}); var now=Date.now(); if(on&&!G.was)G.t=now; G.was=on; return on&&(now-G.t)<6000;}catch(e){return on;}})()))return \"GREEN FLAG\"; return \"\";})()",
                                 "_result"
                             ],
                             "type": "METHOD_CHAINING"
@@ -10949,7 +11416,7 @@
                         "x": 480,
                         "y": 120
                     },
-                    "id": 144,
+                    "id": 149,
                     "macros": {},
                     "name": "Flag name",
                     "plugins": [],
@@ -11097,11 +11564,11 @@
                         "height": 124,
                         "locked": false,
                         "visible": true,
-                        "width": 132,
+                        "width": 172,
                         "x": 20,
                         "y": 16
                     },
-                    "id": 146,
+                    "id": 151,
                     "macros": {},
                     "name": "Pos bg",
                     "plugins": [],
@@ -11166,11 +11633,11 @@
                         "height": 5,
                         "locked": false,
                         "visible": true,
-                        "width": 132,
+                        "width": 172,
                         "x": 20,
                         "y": 16
                     },
-                    "id": 147,
+                    "id": 152,
                     "macros": {},
                     "name": "Pos accent",
                     "plugins": [],
@@ -11236,10 +11703,10 @@
                         "locked": false,
                         "visible": true,
                         "width": 17.04,
-                        "x": 143.48,
+                        "x": 183.48,
                         "y": 7.48
                     },
-                    "id": 148,
+                    "id": 153,
                     "macros": {},
                     "name": "Pos cut",
                     "plugins": [],
@@ -11300,7 +11767,7 @@
                         "x": 32,
                         "y": 26
                     },
-                    "id": 149,
+                    "id": 154,
                     "macros": {},
                     "name": "Pos label",
                     "plugins": [],
@@ -11391,11 +11858,11 @@
                         "height": 90,
                         "locked": false,
                         "visible": true,
-                        "width": 132,
+                        "width": 118,
                         "x": 20,
                         "y": 46
                     },
-                    "id": 150,
+                    "id": 155,
                     "macros": {},
                     "name": "Position",
                     "plugins": [],
@@ -11407,12 +11874,107 @@
                         "fontFamily": "Lato",
                         "fontSize": 60,
                         "fontWeight": 500,
-                        "horizontalAlignment": "AlignCenter",
+                        "horizontalAlignment": "AlignRight",
                         "paddingBottom": 0,
                         "paddingLeft": 0,
                         "paddingRight": 0,
                         "paddingTop": 0,
                         "text": "P4",
+                        "verticalAlignment": "AlignCenter",
+                        "wrapText": false
+                    },
+                    "textEffect": {
+                        "shadowBlur": 0,
+                        "shadowColor": {
+                            "color": "#00000000",
+                            "type": "SOLID"
+                        },
+                        "shadowDepth": 0,
+                        "shadowDirection": 0
+                    },
+                    "type": "Text.qml"
+                },
+                {
+                    "actions": {},
+                    "binding": {
+                        "text.text": {
+                            "methods": [
+                                "(function(){var n=(function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/CurrentCarCount\").value); return n>0?\"/\"+n:\"\";})()",
+                                "_result"
+                            ],
+                            "type": "METHOD_CHAINING"
+                        }
+                    },
+                    "borderStyle": {
+                        "allBorders": 0,
+                        "allCornerRadius": 0,
+                        "borderColor": {
+                            "color": "#00000000",
+                            "type": "SOLID"
+                        },
+                        "bordersBottom": 0,
+                        "bordersLeft": 0,
+                        "bordersRight": 0,
+                        "bordersTop": 0,
+                        "radiusBottomLeft": 0,
+                        "radiusBottomRight": 0,
+                        "radiusTopLeft": 0,
+                        "radiusTopRight": 0
+                    },
+                    "children": [],
+                    "effect": {
+                        "blinkDelay": 250,
+                        "blinkEnabled": false,
+                        "blurRadius": 0,
+                        "gravitySensorEnabled": false,
+                        "opacity": 100,
+                        "outerShadow": {
+                            "blur": 0,
+                            "color": {
+                                "color": "#00000000",
+                                "type": "SOLID"
+                            },
+                            "depth": 0,
+                            "direction": 0
+                        },
+                        "rotation": 0
+                    },
+                    "general": {
+                        "backgroundColor": {
+                            "color": "#00000000",
+                            "type": "SOLID"
+                        },
+                        "borderColor": {
+                            "color": "#00000000",
+                            "type": "SOLID"
+                        },
+                        "borderRadius": 0,
+                        "borderWidth": 0,
+                        "height": 34,
+                        "locked": false,
+                        "visible": true,
+                        "width": 48,
+                        "x": 141,
+                        "y": 89
+                    },
+                    "id": 156,
+                    "macros": {},
+                    "name": "Position cars",
+                    "plugins": [],
+                    "text": {
+                        "fontColor": {
+                            "color": "#FF8E9885",
+                            "type": "SOLID"
+                        },
+                        "fontFamily": "Lato",
+                        "fontSize": 26,
+                        "fontWeight": 500,
+                        "horizontalAlignment": "AlignLeft",
+                        "paddingBottom": 0,
+                        "paddingLeft": 0,
+                        "paddingRight": 0,
+                        "paddingTop": 0,
+                        "text": "/18",
                         "verticalAlignment": "AlignCenter",
                         "wrapText": false
                     },
@@ -11486,11 +12048,11 @@
                         "height": 84,
                         "locked": false,
                         "visible": true,
-                        "width": 702,
-                        "x": 176,
+                        "width": 676,
+                        "x": 216,
                         "y": 34
                     },
-                    "id": 151,
+                    "id": 157,
                     "macros": {},
                     "name": "Rev dim 0",
                     "plugins": [],
@@ -11555,11 +12117,11 @@
                         "height": 84,
                         "locked": false,
                         "visible": true,
-                        "width": 216,
-                        "x": 878,
+                        "width": 208,
+                        "x": 892,
                         "y": 34
                     },
-                    "id": 152,
+                    "id": 158,
                     "macros": {},
                     "name": "Rev dim 13",
                     "plugins": [],
@@ -11624,11 +12186,11 @@
                         "height": 84,
                         "locked": false,
                         "visible": true,
-                        "width": 162,
-                        "x": 1094,
+                        "width": 156,
+                        "x": 1100,
                         "y": 34
                     },
-                    "id": 153,
+                    "id": 159,
                     "macros": {},
                     "name": "Rev dim 17",
                     "plugins": [],
@@ -11684,11 +12246,11 @@
                         "height": 84,
                         "locked": false,
                         "visible": true,
-                        "width": 702,
-                        "x": 176,
+                        "width": 676,
+                        "x": 216,
                         "y": 34
                     },
-                    "id": 154,
+                    "id": 160,
                     "linearGauge": {
                         "alternateStyle": {
                             "gaugeColor": {
@@ -11765,11 +12327,11 @@
                         "height": 84,
                         "locked": false,
                         "visible": true,
-                        "width": 216,
-                        "x": 878,
+                        "width": 208,
+                        "x": 892,
                         "y": 34
                     },
-                    "id": 155,
+                    "id": 161,
                     "linearGauge": {
                         "alternateStyle": {
                             "gaugeColor": {
@@ -11846,11 +12408,11 @@
                         "height": 84,
                         "locked": false,
                         "visible": true,
-                        "width": 162,
-                        "x": 1094,
+                        "width": 156,
+                        "x": 1100,
                         "y": 34
                     },
-                    "id": 156,
+                    "id": 162,
                     "linearGauge": {
                         "alternateStyle": {
                             "gaugeColor": {
@@ -11924,7 +12486,7 @@
                     },
                     "general": {
                         "backgroundColor": {
-                            "color": "#FF0B0D09",
+                            "color": "#FF000000",
                             "type": "SOLID"
                         },
                         "borderColor": {
@@ -11937,10 +12499,10 @@
                         "locked": false,
                         "visible": true,
                         "width": 124.85,
-                        "x": 110.57,
+                        "x": 150.57,
                         "y": 67.09
                     },
-                    "id": 157,
+                    "id": 163,
                     "macros": {},
                     "name": "Rev cut 00",
                     "plugins": [],
@@ -11993,7 +12555,7 @@
                     },
                     "general": {
                         "backgroundColor": {
-                            "color": "#FF0B0D09",
+                            "color": "#FF000000",
                             "type": "SOLID"
                         },
                         "borderColor": {
@@ -12006,10 +12568,10 @@
                         "locked": false,
                         "visible": true,
                         "width": 124.85,
-                        "x": 164.57,
+                        "x": 202.57,
                         "y": 67.09
                     },
-                    "id": 158,
+                    "id": 164,
                     "macros": {},
                     "name": "Rev cut 01",
                     "plugins": [],
@@ -12062,7 +12624,7 @@
                     },
                     "general": {
                         "backgroundColor": {
-                            "color": "#FF0B0D09",
+                            "color": "#FF000000",
                             "type": "SOLID"
                         },
                         "borderColor": {
@@ -12075,10 +12637,10 @@
                         "locked": false,
                         "visible": true,
                         "width": 124.85,
-                        "x": 218.57,
+                        "x": 254.57,
                         "y": 67.09
                     },
-                    "id": 159,
+                    "id": 165,
                     "macros": {},
                     "name": "Rev cut 02",
                     "plugins": [],
@@ -12131,7 +12693,7 @@
                     },
                     "general": {
                         "backgroundColor": {
-                            "color": "#FF0B0D09",
+                            "color": "#FF000000",
                             "type": "SOLID"
                         },
                         "borderColor": {
@@ -12144,10 +12706,10 @@
                         "locked": false,
                         "visible": true,
                         "width": 124.85,
-                        "x": 272.57,
+                        "x": 306.57,
                         "y": 67.09
                     },
-                    "id": 160,
+                    "id": 166,
                     "macros": {},
                     "name": "Rev cut 03",
                     "plugins": [],
@@ -12200,7 +12762,7 @@
                     },
                     "general": {
                         "backgroundColor": {
-                            "color": "#FF0B0D09",
+                            "color": "#FF000000",
                             "type": "SOLID"
                         },
                         "borderColor": {
@@ -12213,10 +12775,10 @@
                         "locked": false,
                         "visible": true,
                         "width": 124.85,
-                        "x": 326.57,
+                        "x": 358.57,
                         "y": 67.09
                     },
-                    "id": 161,
+                    "id": 167,
                     "macros": {},
                     "name": "Rev cut 04",
                     "plugins": [],
@@ -12269,7 +12831,7 @@
                     },
                     "general": {
                         "backgroundColor": {
-                            "color": "#FF0B0D09",
+                            "color": "#FF000000",
                             "type": "SOLID"
                         },
                         "borderColor": {
@@ -12282,10 +12844,10 @@
                         "locked": false,
                         "visible": true,
                         "width": 124.85,
-                        "x": 380.57,
+                        "x": 410.57,
                         "y": 67.09
                     },
-                    "id": 162,
+                    "id": 168,
                     "macros": {},
                     "name": "Rev cut 05",
                     "plugins": [],
@@ -12338,7 +12900,7 @@
                     },
                     "general": {
                         "backgroundColor": {
-                            "color": "#FF0B0D09",
+                            "color": "#FF000000",
                             "type": "SOLID"
                         },
                         "borderColor": {
@@ -12351,10 +12913,10 @@
                         "locked": false,
                         "visible": true,
                         "width": 124.85,
-                        "x": 434.57,
+                        "x": 462.57,
                         "y": 67.09
                     },
-                    "id": 163,
+                    "id": 169,
                     "macros": {},
                     "name": "Rev cut 06",
                     "plugins": [],
@@ -12407,7 +12969,7 @@
                     },
                     "general": {
                         "backgroundColor": {
-                            "color": "#FF0B0D09",
+                            "color": "#FF000000",
                             "type": "SOLID"
                         },
                         "borderColor": {
@@ -12420,10 +12982,10 @@
                         "locked": false,
                         "visible": true,
                         "width": 124.85,
-                        "x": 488.57,
+                        "x": 514.57,
                         "y": 67.09
                     },
-                    "id": 164,
+                    "id": 170,
                     "macros": {},
                     "name": "Rev cut 07",
                     "plugins": [],
@@ -12476,7 +13038,7 @@
                     },
                     "general": {
                         "backgroundColor": {
-                            "color": "#FF0B0D09",
+                            "color": "#FF000000",
                             "type": "SOLID"
                         },
                         "borderColor": {
@@ -12489,10 +13051,10 @@
                         "locked": false,
                         "visible": true,
                         "width": 124.85,
-                        "x": 542.57,
+                        "x": 566.57,
                         "y": 67.09
                     },
-                    "id": 165,
+                    "id": 171,
                     "macros": {},
                     "name": "Rev cut 08",
                     "plugins": [],
@@ -12545,7 +13107,7 @@
                     },
                     "general": {
                         "backgroundColor": {
-                            "color": "#FF0B0D09",
+                            "color": "#FF000000",
                             "type": "SOLID"
                         },
                         "borderColor": {
@@ -12558,10 +13120,10 @@
                         "locked": false,
                         "visible": true,
                         "width": 124.85,
-                        "x": 596.57,
+                        "x": 618.57,
                         "y": 67.09
                     },
-                    "id": 166,
+                    "id": 172,
                     "macros": {},
                     "name": "Rev cut 09",
                     "plugins": [],
@@ -12614,7 +13176,7 @@
                     },
                     "general": {
                         "backgroundColor": {
-                            "color": "#FF0B0D09",
+                            "color": "#FF000000",
                             "type": "SOLID"
                         },
                         "borderColor": {
@@ -12627,10 +13189,10 @@
                         "locked": false,
                         "visible": true,
                         "width": 124.85,
-                        "x": 650.57,
+                        "x": 670.57,
                         "y": 67.09
                     },
-                    "id": 167,
+                    "id": 173,
                     "macros": {},
                     "name": "Rev cut 10",
                     "plugins": [],
@@ -12683,7 +13245,7 @@
                     },
                     "general": {
                         "backgroundColor": {
-                            "color": "#FF0B0D09",
+                            "color": "#FF000000",
                             "type": "SOLID"
                         },
                         "borderColor": {
@@ -12696,10 +13258,10 @@
                         "locked": false,
                         "visible": true,
                         "width": 124.85,
-                        "x": 704.57,
+                        "x": 722.57,
                         "y": 67.09
                     },
-                    "id": 168,
+                    "id": 174,
                     "macros": {},
                     "name": "Rev cut 11",
                     "plugins": [],
@@ -12752,7 +13314,7 @@
                     },
                     "general": {
                         "backgroundColor": {
-                            "color": "#FF0B0D09",
+                            "color": "#FF000000",
                             "type": "SOLID"
                         },
                         "borderColor": {
@@ -12765,10 +13327,10 @@
                         "locked": false,
                         "visible": true,
                         "width": 124.85,
-                        "x": 758.57,
+                        "x": 774.57,
                         "y": 67.09
                     },
-                    "id": 169,
+                    "id": 175,
                     "macros": {},
                     "name": "Rev cut 12",
                     "plugins": [],
@@ -12821,7 +13383,7 @@
                     },
                     "general": {
                         "backgroundColor": {
-                            "color": "#FF0B0D09",
+                            "color": "#FF000000",
                             "type": "SOLID"
                         },
                         "borderColor": {
@@ -12834,10 +13396,10 @@
                         "locked": false,
                         "visible": true,
                         "width": 124.85,
-                        "x": 812.57,
+                        "x": 826.57,
                         "y": 67.09
                     },
-                    "id": 170,
+                    "id": 176,
                     "macros": {},
                     "name": "Rev cut 13",
                     "plugins": [],
@@ -12890,7 +13452,7 @@
                     },
                     "general": {
                         "backgroundColor": {
-                            "color": "#FF0B0D09",
+                            "color": "#FF000000",
                             "type": "SOLID"
                         },
                         "borderColor": {
@@ -12903,10 +13465,10 @@
                         "locked": false,
                         "visible": true,
                         "width": 124.85,
-                        "x": 866.57,
+                        "x": 878.57,
                         "y": 67.09
                     },
-                    "id": 171,
+                    "id": 177,
                     "macros": {},
                     "name": "Rev cut 14",
                     "plugins": [],
@@ -12959,7 +13521,7 @@
                     },
                     "general": {
                         "backgroundColor": {
-                            "color": "#FF0B0D09",
+                            "color": "#FF000000",
                             "type": "SOLID"
                         },
                         "borderColor": {
@@ -12972,10 +13534,10 @@
                         "locked": false,
                         "visible": true,
                         "width": 124.85,
-                        "x": 920.57,
+                        "x": 930.57,
                         "y": 67.09
                     },
-                    "id": 172,
+                    "id": 178,
                     "macros": {},
                     "name": "Rev cut 15",
                     "plugins": [],
@@ -13028,7 +13590,7 @@
                     },
                     "general": {
                         "backgroundColor": {
-                            "color": "#FF0B0D09",
+                            "color": "#FF000000",
                             "type": "SOLID"
                         },
                         "borderColor": {
@@ -13041,10 +13603,10 @@
                         "locked": false,
                         "visible": true,
                         "width": 124.85,
-                        "x": 974.57,
+                        "x": 982.57,
                         "y": 67.09
                     },
-                    "id": 173,
+                    "id": 179,
                     "macros": {},
                     "name": "Rev cut 16",
                     "plugins": [],
@@ -13097,7 +13659,7 @@
                     },
                     "general": {
                         "backgroundColor": {
-                            "color": "#FF0B0D09",
+                            "color": "#FF000000",
                             "type": "SOLID"
                         },
                         "borderColor": {
@@ -13110,10 +13672,10 @@
                         "locked": false,
                         "visible": true,
                         "width": 124.85,
-                        "x": 1028.57,
+                        "x": 1034.57,
                         "y": 67.09
                     },
-                    "id": 174,
+                    "id": 180,
                     "macros": {},
                     "name": "Rev cut 17",
                     "plugins": [],
@@ -13166,7 +13728,7 @@
                     },
                     "general": {
                         "backgroundColor": {
-                            "color": "#FF0B0D09",
+                            "color": "#FF000000",
                             "type": "SOLID"
                         },
                         "borderColor": {
@@ -13179,10 +13741,10 @@
                         "locked": false,
                         "visible": true,
                         "width": 124.85,
-                        "x": 1082.57,
+                        "x": 1086.57,
                         "y": 67.09
                     },
-                    "id": 175,
+                    "id": 181,
                     "macros": {},
                     "name": "Rev cut 18",
                     "plugins": [],
@@ -13235,7 +13797,7 @@
                     },
                     "general": {
                         "backgroundColor": {
-                            "color": "#FF0B0D09",
+                            "color": "#FF000000",
                             "type": "SOLID"
                         },
                         "borderColor": {
@@ -13248,10 +13810,10 @@
                         "locked": false,
                         "visible": true,
                         "width": 124.85,
-                        "x": 1136.57,
+                        "x": 1138.57,
                         "y": 67.09
                     },
-                    "id": 176,
+                    "id": 182,
                     "macros": {},
                     "name": "Rev cut 19",
                     "plugins": [],
@@ -13304,7 +13866,7 @@
                     },
                     "general": {
                         "backgroundColor": {
-                            "color": "#FF0B0D09",
+                            "color": "#FF000000",
                             "type": "SOLID"
                         },
                         "borderColor": {
@@ -13320,7 +13882,7 @@
                         "x": 1190.57,
                         "y": 67.09
                     },
-                    "id": 177,
+                    "id": 183,
                     "macros": {},
                     "name": "Rev cut 20",
                     "plugins": [],
@@ -13393,11 +13955,11 @@
                         "height": 124,
                         "locked": false,
                         "visible": false,
-                        "width": 1090,
-                        "x": 170,
+                        "width": 1050,
+                        "x": 210,
                         "y": 16
                     },
-                    "id": 178,
+                    "id": 184,
                     "macros": {},
                     "name": "Pit banner",
                     "plugins": [],
@@ -13462,11 +14024,11 @@
                         "height": 124,
                         "locked": false,
                         "visible": false,
-                        "width": 600,
-                        "x": 200,
+                        "width": 560,
+                        "x": 240,
                         "y": 16
                     },
-                    "id": 179,
+                    "id": 185,
                     "macros": {},
                     "name": "Pit label",
                     "plugins": [],
@@ -13568,7 +14130,7 @@
                         "x": 820,
                         "y": 16
                     },
-                    "id": 180,
+                    "id": 186,
                     "macros": {},
                     "name": "Pit speed",
                     "plugins": [],
@@ -13663,7 +14225,7 @@
                         "x": 20,
                         "y": 160
                     },
-                    "id": 181,
+                    "id": 187,
                     "macros": {},
                     "name": "Q Lap bg",
                     "plugins": [],
@@ -13732,7 +14294,7 @@
                         "x": 20,
                         "y": 160
                     },
-                    "id": 182,
+                    "id": 188,
                     "macros": {},
                     "name": "Q Lap accent",
                     "plugins": [],
@@ -13801,7 +14363,7 @@
                         "x": 680,
                         "y": 160
                     },
-                    "id": 183,
+                    "id": 189,
                     "macros": {},
                     "name": "Q Flag 0",
                     "plugins": [],
@@ -13870,7 +14432,7 @@
                         "x": 720,
                         "y": 160
                     },
-                    "id": 184,
+                    "id": 190,
                     "macros": {},
                     "name": "Q Flag 1",
                     "plugins": [],
@@ -13939,7 +14501,7 @@
                         "x": 760,
                         "y": 160
                     },
-                    "id": 185,
+                    "id": 191,
                     "macros": {},
                     "name": "Q Flag 2",
                     "plugins": [],
@@ -14008,7 +14570,7 @@
                         "x": 791.48,
                         "y": 151.48
                     },
-                    "id": 186,
+                    "id": 192,
                     "macros": {},
                     "name": "Q Lap cut",
                     "plugins": [],
@@ -14069,7 +14631,7 @@
                         "x": 36,
                         "y": 170
                     },
-                    "id": 187,
+                    "id": 193,
                     "macros": {},
                     "name": "Q Lap label",
                     "plugins": [],
@@ -14171,7 +14733,7 @@
                         "x": 36,
                         "y": 190
                     },
-                    "id": 188,
+                    "id": 194,
                     "macros": {},
                     "name": "Q Lap value",
                     "plugins": [],
@@ -14266,7 +14828,7 @@
                         "x": 600,
                         "y": 168
                     },
-                    "id": 189,
+                    "id": 195,
                     "macros": {},
                     "name": "Q Invalid",
                     "plugins": [],
@@ -14361,7 +14923,7 @@
                         "x": 820,
                         "y": 160
                     },
-                    "id": 190,
+                    "id": 196,
                     "macros": {},
                     "name": "Q Delta bg",
                     "plugins": [],
@@ -14430,7 +14992,7 @@
                         "x": 1251.48,
                         "y": 151.48
                     },
-                    "id": 191,
+                    "id": 197,
                     "macros": {},
                     "name": "Q Delta cut",
                     "plugins": [],
@@ -14507,7 +15069,7 @@
                         "x": 820,
                         "y": 160
                     },
-                    "id": 192,
+                    "id": 198,
                     "macros": {},
                     "name": "Q Delta bar",
                     "plugins": [],
@@ -14568,7 +15130,7 @@
                         "x": 840,
                         "y": 170
                     },
-                    "id": 193,
+                    "id": 199,
                     "macros": {},
                     "name": "Q Delta label",
                     "plugins": [],
@@ -14670,7 +15232,7 @@
                         "x": 840,
                         "y": 192
                     },
-                    "id": 194,
+                    "id": 200,
                     "macros": {},
                     "name": "Q Delta value",
                     "plugins": [],
@@ -14765,7 +15327,7 @@
                         "x": 840,
                         "y": 292
                     },
-                    "id": 195,
+                    "id": 201,
                     "macros": {},
                     "name": "Q Delta bg",
                     "plugins": [],
@@ -14825,7 +15387,7 @@
                         "x": 840,
                         "y": 292
                     },
-                    "id": 196,
+                    "id": 202,
                     "linearGauge": {
                         "alternateStyle": {
                             "gaugeColor": {
@@ -14906,7 +15468,7 @@
                         "x": 1042,
                         "y": 292
                     },
-                    "id": 197,
+                    "id": 203,
                     "linearGauge": {
                         "alternateStyle": {
                             "gaugeColor": {
@@ -14996,7 +15558,7 @@
                         "x": 1041,
                         "y": 287
                     },
-                    "id": 198,
+                    "id": 204,
                     "macros": {},
                     "name": "Q Delta centre",
                     "plugins": [],
@@ -15065,7 +15627,7 @@
                         "x": 20,
                         "y": 345
                     },
-                    "id": 199,
+                    "id": 205,
                     "macros": {},
                     "name": "Q Prog bg",
                     "plugins": [],
@@ -15134,7 +15696,7 @@
                         "x": 20,
                         "y": 345
                     },
-                    "id": 200,
+                    "id": 206,
                     "macros": {},
                     "name": "Q Prog accent",
                     "plugins": [],
@@ -15203,7 +15765,7 @@
                         "x": 791.48,
                         "y": 336.48
                     },
-                    "id": 201,
+                    "id": 207,
                     "macros": {},
                     "name": "Q Prog cut",
                     "plugins": [],
@@ -15264,7 +15826,7 @@
                         "x": 36,
                         "y": 355
                     },
-                    "id": 202,
+                    "id": 208,
                     "macros": {},
                     "name": "Q Prog label",
                     "plugins": [],
@@ -15359,7 +15921,7 @@
                         "x": 658,
                         "y": 356
                     },
-                    "id": 203,
+                    "id": 209,
                     "macros": {},
                     "name": "Q Prog badge stroke c",
                     "plugins": [],
@@ -15428,7 +15990,7 @@
                         "x": 648.42,
                         "y": 360.52
                     },
-                    "id": 204,
+                    "id": 210,
                     "macros": {},
                     "name": "Q Prog badge stroke L t0",
                     "plugins": [],
@@ -15497,7 +16059,7 @@
                         "x": 648.42,
                         "y": 366.65
                     },
-                    "id": 205,
+                    "id": 211,
                     "macros": {},
                     "name": "Q Prog badge stroke L t1",
                     "plugins": [],
@@ -15566,7 +16128,7 @@
                         "x": 757.53,
                         "y": 360.52
                     },
-                    "id": 206,
+                    "id": 212,
                     "macros": {},
                     "name": "Q Prog badge stroke R t0",
                     "plugins": [],
@@ -15635,7 +16197,7 @@
                         "x": 757.53,
                         "y": 366.65
                     },
-                    "id": 207,
+                    "id": 213,
                     "macros": {},
                     "name": "Q Prog badge stroke R t1",
                     "plugins": [],
@@ -15704,7 +16266,7 @@
                         "x": 660,
                         "y": 358
                     },
-                    "id": 208,
+                    "id": 214,
                     "macros": {},
                     "name": "Q Prog badge fill c",
                     "plugins": [],
@@ -15773,7 +16335,7 @@
                         "x": 651.46,
                         "y": 362.75
                     },
-                    "id": 209,
+                    "id": 215,
                     "macros": {},
                     "name": "Q Prog badge fill L t0",
                     "plugins": [],
@@ -15842,7 +16404,7 @@
                         "x": 651.46,
                         "y": 367.93
                     },
-                    "id": 210,
+                    "id": 216,
                     "macros": {},
                     "name": "Q Prog badge fill L t1",
                     "plugins": [],
@@ -15911,7 +16473,7 @@
                         "x": 758.18,
                         "y": 362.75
                     },
-                    "id": 211,
+                    "id": 217,
                     "macros": {},
                     "name": "Q Prog badge fill R t0",
                     "plugins": [],
@@ -15980,7 +16542,7 @@
                         "x": 758.18,
                         "y": 367.93
                     },
-                    "id": 212,
+                    "id": 218,
                     "macros": {},
                     "name": "Q Prog badge fill R t1",
                     "plugins": [],
@@ -16049,7 +16611,7 @@
                         "x": 646,
                         "y": 357
                     },
-                    "id": 213,
+                    "id": 219,
                     "macros": {},
                     "name": "Q Prog pct",
                     "plugins": [],
@@ -16144,7 +16706,7 @@
                         "x": 36,
                         "y": 404
                     },
-                    "id": 214,
+                    "id": 220,
                     "macros": {},
                     "name": "Q Prog dim",
                     "plugins": [],
@@ -16204,7 +16766,7 @@
                         "x": 36,
                         "y": 404
                     },
-                    "id": 215,
+                    "id": 221,
                     "linearGauge": {
                         "alternateStyle": {
                             "gaugeColor": {
@@ -16294,7 +16856,7 @@
                         "x": 6.44,
                         "y": 418.2
                     },
-                    "id": 216,
+                    "id": 222,
                     "macros": {},
                     "name": "Q Prog cut 00",
                     "plugins": [],
@@ -16363,7 +16925,7 @@
                         "x": 37.44,
                         "y": 418.2
                     },
-                    "id": 217,
+                    "id": 223,
                     "macros": {},
                     "name": "Q Prog cut 01",
                     "plugins": [],
@@ -16432,7 +16994,7 @@
                         "x": 68.44,
                         "y": 418.2
                     },
-                    "id": 218,
+                    "id": 224,
                     "macros": {},
                     "name": "Q Prog cut 02",
                     "plugins": [],
@@ -16501,7 +17063,7 @@
                         "x": 99.44,
                         "y": 418.2
                     },
-                    "id": 219,
+                    "id": 225,
                     "macros": {},
                     "name": "Q Prog cut 03",
                     "plugins": [],
@@ -16570,7 +17132,7 @@
                         "x": 130.44,
                         "y": 418.2
                     },
-                    "id": 220,
+                    "id": 226,
                     "macros": {},
                     "name": "Q Prog cut 04",
                     "plugins": [],
@@ -16639,7 +17201,7 @@
                         "x": 161.44,
                         "y": 418.2
                     },
-                    "id": 221,
+                    "id": 227,
                     "macros": {},
                     "name": "Q Prog cut 05",
                     "plugins": [],
@@ -16708,7 +17270,7 @@
                         "x": 192.44,
                         "y": 418.2
                     },
-                    "id": 222,
+                    "id": 228,
                     "macros": {},
                     "name": "Q Prog cut 06",
                     "plugins": [],
@@ -16777,7 +17339,7 @@
                         "x": 223.44,
                         "y": 418.2
                     },
-                    "id": 223,
+                    "id": 229,
                     "macros": {},
                     "name": "Q Prog cut 07",
                     "plugins": [],
@@ -16846,7 +17408,7 @@
                         "x": 254.44,
                         "y": 418.2
                     },
-                    "id": 224,
+                    "id": 230,
                     "macros": {},
                     "name": "Q Prog cut 08",
                     "plugins": [],
@@ -16915,7 +17477,7 @@
                         "x": 285.44,
                         "y": 418.2
                     },
-                    "id": 225,
+                    "id": 231,
                     "macros": {},
                     "name": "Q Prog cut 09",
                     "plugins": [],
@@ -16984,7 +17546,7 @@
                         "x": 316.44,
                         "y": 418.2
                     },
-                    "id": 226,
+                    "id": 232,
                     "macros": {},
                     "name": "Q Prog cut 10",
                     "plugins": [],
@@ -17053,7 +17615,7 @@
                         "x": 347.44,
                         "y": 418.2
                     },
-                    "id": 227,
+                    "id": 233,
                     "macros": {},
                     "name": "Q Prog cut 11",
                     "plugins": [],
@@ -17122,7 +17684,7 @@
                         "x": 378.44,
                         "y": 418.2
                     },
-                    "id": 228,
+                    "id": 234,
                     "macros": {},
                     "name": "Q Prog cut 12",
                     "plugins": [],
@@ -17191,7 +17753,7 @@
                         "x": 409.44,
                         "y": 418.2
                     },
-                    "id": 229,
+                    "id": 235,
                     "macros": {},
                     "name": "Q Prog cut 13",
                     "plugins": [],
@@ -17260,7 +17822,7 @@
                         "x": 440.44,
                         "y": 418.2
                     },
-                    "id": 230,
+                    "id": 236,
                     "macros": {},
                     "name": "Q Prog cut 14",
                     "plugins": [],
@@ -17329,7 +17891,7 @@
                         "x": 471.44,
                         "y": 418.2
                     },
-                    "id": 231,
+                    "id": 237,
                     "macros": {},
                     "name": "Q Prog cut 15",
                     "plugins": [],
@@ -17398,7 +17960,7 @@
                         "x": 502.44,
                         "y": 418.2
                     },
-                    "id": 232,
+                    "id": 238,
                     "macros": {},
                     "name": "Q Prog cut 16",
                     "plugins": [],
@@ -17467,7 +18029,7 @@
                         "x": 533.44,
                         "y": 418.2
                     },
-                    "id": 233,
+                    "id": 239,
                     "macros": {},
                     "name": "Q Prog cut 17",
                     "plugins": [],
@@ -17536,7 +18098,7 @@
                         "x": 564.44,
                         "y": 418.2
                     },
-                    "id": 234,
+                    "id": 240,
                     "macros": {},
                     "name": "Q Prog cut 18",
                     "plugins": [],
@@ -17605,7 +18167,7 @@
                         "x": 595.44,
                         "y": 418.2
                     },
-                    "id": 235,
+                    "id": 241,
                     "macros": {},
                     "name": "Q Prog cut 19",
                     "plugins": [],
@@ -17674,7 +18236,7 @@
                         "x": 626.44,
                         "y": 418.2
                     },
-                    "id": 236,
+                    "id": 242,
                     "macros": {},
                     "name": "Q Prog cut 20",
                     "plugins": [],
@@ -17743,7 +18305,7 @@
                         "x": 657.44,
                         "y": 418.2
                     },
-                    "id": 237,
+                    "id": 243,
                     "macros": {},
                     "name": "Q Prog cut 21",
                     "plugins": [],
@@ -17812,7 +18374,7 @@
                         "x": 688.44,
                         "y": 418.2
                     },
-                    "id": 238,
+                    "id": 244,
                     "macros": {},
                     "name": "Q Prog cut 22",
                     "plugins": [],
@@ -17881,7 +18443,7 @@
                         "x": 719.44,
                         "y": 418.2
                     },
-                    "id": 239,
+                    "id": 245,
                     "macros": {},
                     "name": "Q Prog cut 23",
                     "plugins": [],
@@ -17950,7 +18512,7 @@
                         "x": 750.44,
                         "y": 418.2
                     },
-                    "id": 240,
+                    "id": 246,
                     "macros": {},
                     "name": "Q Prog cut 24",
                     "plugins": [],
@@ -18019,7 +18581,7 @@
                         "x": 24,
                         "y": 398
                     },
-                    "id": 241,
+                    "id": 247,
                     "macros": {},
                     "name": "Q Prog mask top",
                     "plugins": [],
@@ -18088,7 +18650,7 @@
                         "x": 24,
                         "y": 448
                     },
-                    "id": 242,
+                    "id": 248,
                     "macros": {},
                     "name": "Q Prog mask bottom",
                     "plugins": [],
@@ -18099,7 +18661,7 @@
                     "binding": {
                         "general.backgroundColor": {
                             "methods": [
-                                "((function(){var v=(function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/patch/TrackPositionPercent\").value), t=(function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/CurrentLapTime\").value); if(t>3600)t=t/1000; if(v>0&&v<=1.0001&&t>3)v=v*100; return Math.max(0,Math.min(100,v));})() >= 25) ? \"#8845C4\" : \"#8E9885\"",
+                                "((function(){var v=(function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/patch/TrackPositionPercent\").value), t=(function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/CurrentLapTime\").value); if(t>3600)t=t/1000; if(v>0&&v<=1.0001&&t>3)v=v*100; return Math.max(0,Math.min(100,v));})() >= 25) ? \"#74D600\" : \"#8E9885\"",
                                 "_result"
                             ],
                             "type": "METHOD_CHAINING"
@@ -18149,7 +18711,7 @@
                     },
                     "general": {
                         "backgroundColor": {
-                            "color": "#FF8845C4",
+                            "color": "#FF74D600",
                             "type": "SOLID"
                         },
                         "borderColor": {
@@ -18165,7 +18727,7 @@
                         "x": 216,
                         "y": 455
                     },
-                    "id": 243,
+                    "id": 249,
                     "macros": {},
                     "name": "Q Prog diamond 1",
                     "plugins": [],
@@ -18176,7 +18738,7 @@
                     "binding": {
                         "text.fontColor": {
                             "methods": [
-                                "((function(){var v=(function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/patch/TrackPositionPercent\").value), t=(function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/CurrentLapTime\").value); if(t>3600)t=t/1000; if(v>0&&v<=1.0001&&t>3)v=v*100; return Math.max(0,Math.min(100,v));})() >= 25) ? \"#8845C4\" : \"#8E9885\"",
+                                "((function(){var v=(function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/patch/TrackPositionPercent\").value), t=(function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/CurrentLapTime\").value); if(t>3600)t=t/1000; if(v>0&&v<=1.0001&&t>3)v=v*100; return Math.max(0,Math.min(100,v));})() >= 25) ? \"#74D600\" : \"#8E9885\"",
                                 "_result"
                             ],
                             "type": "METHOD_CHAINING"
@@ -18234,13 +18796,13 @@
                         "x": 182,
                         "y": 470
                     },
-                    "id": 244,
+                    "id": 250,
                     "macros": {},
                     "name": "Q Prog mark label 1",
                     "plugins": [],
                     "text": {
                         "fontColor": {
-                            "color": "#FF8845C4",
+                            "color": "#FF74D600",
                             "type": "SOLID"
                         },
                         "fontFamily": "Lato",
@@ -18271,7 +18833,7 @@
                     "binding": {
                         "general.backgroundColor": {
                             "methods": [
-                                "((function(){var v=(function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/patch/TrackPositionPercent\").value), t=(function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/CurrentLapTime\").value); if(t>3600)t=t/1000; if(v>0&&v<=1.0001&&t>3)v=v*100; return Math.max(0,Math.min(100,v));})() >= 50) ? \"#8845C4\" : \"#8E9885\"",
+                                "((function(){var v=(function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/patch/TrackPositionPercent\").value), t=(function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/CurrentLapTime\").value); if(t>3600)t=t/1000; if(v>0&&v<=1.0001&&t>3)v=v*100; return Math.max(0,Math.min(100,v));})() >= 50) ? \"#74D600\" : \"#8E9885\"",
                                 "_result"
                             ],
                             "type": "METHOD_CHAINING"
@@ -18337,7 +18899,7 @@
                         "x": 402,
                         "y": 455
                     },
-                    "id": 245,
+                    "id": 251,
                     "macros": {},
                     "name": "Q Prog diamond 2",
                     "plugins": [],
@@ -18348,7 +18910,7 @@
                     "binding": {
                         "text.fontColor": {
                             "methods": [
-                                "((function(){var v=(function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/patch/TrackPositionPercent\").value), t=(function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/CurrentLapTime\").value); if(t>3600)t=t/1000; if(v>0&&v<=1.0001&&t>3)v=v*100; return Math.max(0,Math.min(100,v));})() >= 50) ? \"#8845C4\" : \"#8E9885\"",
+                                "((function(){var v=(function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/patch/TrackPositionPercent\").value), t=(function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/CurrentLapTime\").value); if(t>3600)t=t/1000; if(v>0&&v<=1.0001&&t>3)v=v*100; return Math.max(0,Math.min(100,v));})() >= 50) ? \"#74D600\" : \"#8E9885\"",
                                 "_result"
                             ],
                             "type": "METHOD_CHAINING"
@@ -18406,7 +18968,7 @@
                         "x": 368,
                         "y": 470
                     },
-                    "id": 246,
+                    "id": 252,
                     "macros": {},
                     "name": "Q Prog mark label 2",
                     "plugins": [],
@@ -18443,7 +19005,7 @@
                     "binding": {
                         "general.backgroundColor": {
                             "methods": [
-                                "((function(){var v=(function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/patch/TrackPositionPercent\").value), t=(function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/CurrentLapTime\").value); if(t>3600)t=t/1000; if(v>0&&v<=1.0001&&t>3)v=v*100; return Math.max(0,Math.min(100,v));})() >= 75) ? \"#8845C4\" : \"#8E9885\"",
+                                "((function(){var v=(function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/patch/TrackPositionPercent\").value), t=(function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/CurrentLapTime\").value); if(t>3600)t=t/1000; if(v>0&&v<=1.0001&&t>3)v=v*100; return Math.max(0,Math.min(100,v));})() >= 75) ? \"#74D600\" : \"#8E9885\"",
                                 "_result"
                             ],
                             "type": "METHOD_CHAINING"
@@ -18509,7 +19071,7 @@
                         "x": 588,
                         "y": 455
                     },
-                    "id": 247,
+                    "id": 253,
                     "macros": {},
                     "name": "Q Prog diamond 3",
                     "plugins": [],
@@ -18520,7 +19082,7 @@
                     "binding": {
                         "text.fontColor": {
                             "methods": [
-                                "((function(){var v=(function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/patch/TrackPositionPercent\").value), t=(function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/CurrentLapTime\").value); if(t>3600)t=t/1000; if(v>0&&v<=1.0001&&t>3)v=v*100; return Math.max(0,Math.min(100,v));})() >= 75) ? \"#8845C4\" : \"#8E9885\"",
+                                "((function(){var v=(function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/patch/TrackPositionPercent\").value), t=(function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/CurrentLapTime\").value); if(t>3600)t=t/1000; if(v>0&&v<=1.0001&&t>3)v=v*100; return Math.max(0,Math.min(100,v));})() >= 75) ? \"#74D600\" : \"#8E9885\"",
                                 "_result"
                             ],
                             "type": "METHOD_CHAINING"
@@ -18578,7 +19140,7 @@
                         "x": 554,
                         "y": 470
                     },
-                    "id": 248,
+                    "id": 254,
                     "macros": {},
                     "name": "Q Prog mark label 3",
                     "plugins": [],
@@ -18673,7 +19235,7 @@
                         "x": 820,
                         "y": 345
                     },
-                    "id": 249,
+                    "id": 255,
                     "macros": {},
                     "name": "Q List bg",
                     "plugins": [],
@@ -18742,7 +19304,7 @@
                         "x": 1251.48,
                         "y": 336.48
                     },
-                    "id": 250,
+                    "id": 256,
                     "macros": {},
                     "name": "Q List cut",
                     "plugins": [],
@@ -18803,7 +19365,7 @@
                         "x": 840,
                         "y": 350
                     },
-                    "id": 251,
+                    "id": 257,
                     "macros": {},
                     "name": "Q BEST LAP label",
                     "plugins": [],
@@ -18898,7 +19460,7 @@
                         "x": 1000,
                         "y": 350
                     },
-                    "id": 252,
+                    "id": 258,
                     "macros": {},
                     "name": "Q BEST LAP value",
                     "plugins": [],
@@ -18993,7 +19555,7 @@
                         "x": 836,
                         "y": 406
                     },
-                    "id": 253,
+                    "id": 259,
                     "macros": {},
                     "name": "Q LAST LAP line",
                     "plugins": [],
@@ -19054,7 +19616,7 @@
                         "x": 840,
                         "y": 406
                     },
-                    "id": 254,
+                    "id": 260,
                     "macros": {},
                     "name": "Q LAST LAP label",
                     "plugins": [],
@@ -19149,7 +19711,7 @@
                         "x": 1000,
                         "y": 406
                     },
-                    "id": 255,
+                    "id": 261,
                     "macros": {},
                     "name": "Q LAST LAP value",
                     "plugins": [],
@@ -19244,7 +19806,7 @@
                         "x": 836,
                         "y": 462
                     },
-                    "id": 256,
+                    "id": 262,
                     "macros": {},
                     "name": "Q LAP line",
                     "plugins": [],
@@ -19305,7 +19867,7 @@
                         "x": 840,
                         "y": 462
                     },
-                    "id": 257,
+                    "id": 263,
                     "macros": {},
                     "name": "Q LAP label",
                     "plugins": [],
@@ -19400,7 +19962,7 @@
                         "x": 1000,
                         "y": 462
                     },
-                    "id": 258,
+                    "id": 264,
                     "macros": {},
                     "name": "Q LAP value",
                     "plugins": [],
@@ -19495,7 +20057,7 @@
                         "x": 20,
                         "y": 540
                     },
-                    "id": 259,
+                    "id": 265,
                     "macros": {},
                     "name": "Q Pred bg",
                     "plugins": [],
@@ -19564,7 +20126,7 @@
                         "x": 20,
                         "y": 540
                     },
-                    "id": 260,
+                    "id": 266,
                     "macros": {},
                     "name": "Q Pred accent",
                     "plugins": [],
@@ -19633,7 +20195,7 @@
                         "x": 391.48,
                         "y": 531.48
                     },
-                    "id": 261,
+                    "id": 267,
                     "macros": {},
                     "name": "Q Pred cut",
                     "plugins": [],
@@ -19694,7 +20256,7 @@
                         "x": 36,
                         "y": 550
                     },
-                    "id": 262,
+                    "id": 268,
                     "macros": {},
                     "name": "Q Pred label",
                     "plugins": [],
@@ -19789,7 +20351,7 @@
                         "x": 20,
                         "y": 580
                     },
-                    "id": 263,
+                    "id": 269,
                     "macros": {},
                     "name": "Q Pred value",
                     "plugins": [],
@@ -19884,7 +20446,7 @@
                         "x": 412,
                         "y": 540
                     },
-                    "id": 264,
+                    "id": 270,
                     "macros": {},
                     "name": "Q Session bg",
                     "plugins": [],
@@ -19953,7 +20515,7 @@
                         "x": 412,
                         "y": 540
                     },
-                    "id": 265,
+                    "id": 271,
                     "macros": {},
                     "name": "Q Session accent",
                     "plugins": [],
@@ -20022,7 +20584,7 @@
                         "x": 791.48,
                         "y": 531.48
                     },
-                    "id": 266,
+                    "id": 272,
                     "macros": {},
                     "name": "Q Session cut",
                     "plugins": [],
@@ -20083,7 +20645,7 @@
                         "x": 428,
                         "y": 550
                     },
-                    "id": 267,
+                    "id": 273,
                     "macros": {},
                     "name": "Q Session label",
                     "plugins": [],
@@ -20178,7 +20740,7 @@
                         "x": 412,
                         "y": 580
                     },
-                    "id": 268,
+                    "id": 274,
                     "macros": {},
                     "name": "Q Session value",
                     "plugins": [],
@@ -20273,7 +20835,7 @@
                         "x": 820,
                         "y": 540
                     },
-                    "id": 269,
+                    "id": 275,
                     "macros": {},
                     "name": "Q Gear bg",
                     "plugins": [],
@@ -20342,7 +20904,7 @@
                         "x": 820,
                         "y": 540
                     },
-                    "id": 270,
+                    "id": 276,
                     "macros": {},
                     "name": "Q Gear accent",
                     "plugins": [],
@@ -20411,7 +20973,7 @@
                         "x": 1011.48,
                         "y": 531.48
                     },
-                    "id": 271,
+                    "id": 277,
                     "macros": {},
                     "name": "Q Gear cut",
                     "plugins": [],
@@ -20472,7 +21034,7 @@
                         "x": 836,
                         "y": 550
                     },
-                    "id": 272,
+                    "id": 278,
                     "macros": {},
                     "name": "Q Gear label",
                     "plugins": [],
@@ -20574,7 +21136,7 @@
                         "x": 820,
                         "y": 566
                     },
-                    "id": 273,
+                    "id": 279,
                     "macros": {},
                     "name": "Q Gear value",
                     "plugins": [],
@@ -20669,7 +21231,7 @@
                         "x": 820,
                         "y": 566
                     },
-                    "id": 274,
+                    "id": 280,
                     "macros": {},
                     "name": "Q Gear value neutral",
                     "plugins": [],
@@ -20764,7 +21326,7 @@
                         "x": 1032,
                         "y": 540
                     },
-                    "id": 275,
+                    "id": 281,
                     "macros": {},
                     "name": "Q Speed bg",
                     "plugins": [],
@@ -20833,7 +21395,7 @@
                         "x": 1032,
                         "y": 540
                     },
-                    "id": 276,
+                    "id": 282,
                     "macros": {},
                     "name": "Q Speed accent",
                     "plugins": [],
@@ -20902,7 +21464,7 @@
                         "x": 1251.48,
                         "y": 531.48
                     },
-                    "id": 277,
+                    "id": 283,
                     "macros": {},
                     "name": "Q Speed cut",
                     "plugins": [],
@@ -20963,7 +21525,7 @@
                         "x": 1048,
                         "y": 550
                     },
-                    "id": 278,
+                    "id": 284,
                     "macros": {},
                     "name": "Q Speed label",
                     "plugins": [],
@@ -21058,7 +21620,7 @@
                         "x": 1032,
                         "y": 580
                     },
-                    "id": 279,
+                    "id": 285,
                     "macros": {},
                     "name": "Q Speed value",
                     "plugins": [],
@@ -21095,14 +21657,14 @@
                     "binding": {
                         "general.backgroundColor": {
                             "methods": [
-                                "(function(){if((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/RedFlag\").value)>0)return \"#F4221F\"; if((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/Flag_Black\").value)>0)return \"#F2F4EE\"; if((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/Flag_Orange\").value)>0)return \"#FF7A00\"; if((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/YellowFlag\").value)>0)return \"#FFC20E\"; if((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/BlueFlag\").value)>0)return \"#2F7BFF\"; if((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/WhiteFlag\").value)>0)return \"#F2F4EE\"; if((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/Flag_Checkered\").value)>0)return \"#F2F4EE\"; return \"#0B0D09\";})()",
+                                "(function(){if(((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/RedFlag\").value)>0))return \"#F4221F\"; if(((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/Flag_Black\").value)>0))return \"#F2F4EE\"; if(((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/Flag_Orange\").value)>0))return \"#FF7A00\"; if(((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/YellowFlag\").value)>0))return \"#FFC20E\"; if(((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/BlueFlag\").value)>0))return \"#2F7BFF\"; if(((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/WhiteFlag\").value)>0))return \"#F2F4EE\"; if(((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/Flag_Checkered\").value)>0))return \"#F2F4EE\"; if(((function(){var on=(function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/GreenFlag\").value)>0; try{var g=(function(){return this;})()||{}; var G=g.__cnGreen||(g.__cnGreen={was:false,t:0}); var now=Date.now(); if(on&&!G.was)G.t=now; G.was=on; return on&&(now-G.t)<6000;}catch(e){return on;}})()))return \"#74D600\"; return \"#000000\";})()",
                                 "_result"
                             ],
                             "type": "METHOD_CHAINING"
                         },
                         "general.visible": {
                             "methods": [
-                                "(((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/RedFlag\").value) > 0 || (function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/Flag_Black\").value) > 0 || (function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/Flag_Orange\").value) > 0 || (function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/YellowFlag\").value) > 0 || (function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/BlueFlag\").value) > 0 || (function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/WhiteFlag\").value) > 0 || (function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/Flag_Checkered\").value) > 0) ? 1 : 0) ? 1 : 0",
+                                "((((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/RedFlag\").value)>0) || ((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/Flag_Black\").value)>0) || ((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/Flag_Orange\").value)>0) || ((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/YellowFlag\").value)>0) || ((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/BlueFlag\").value)>0) || ((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/WhiteFlag\").value)>0) || ((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/Flag_Checkered\").value)>0) || ((function(){var on=(function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/GreenFlag\").value)>0; try{var g=(function(){return this;})()||{}; var G=g.__cnGreen||(g.__cnGreen={was:false,t:0}); var now=Date.now(); if(on&&!G.was)G.t=now; G.was=on; return on&&(now-G.t)<6000;}catch(e){return on;}})())) ? 1 : 0) ? 1 : 0",
                                 "_result"
                             ],
                             "type": "METHOD_CHAINING"
@@ -21168,7 +21730,7 @@
                         "x": 0,
                         "y": 0
                     },
-                    "id": 280,
+                    "id": 286,
                     "macros": {},
                     "name": "Flag frame top",
                     "plugins": [],
@@ -21179,14 +21741,14 @@
                     "binding": {
                         "general.backgroundColor": {
                             "methods": [
-                                "(function(){if((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/RedFlag\").value)>0)return \"#F4221F\"; if((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/Flag_Black\").value)>0)return \"#F2F4EE\"; if((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/Flag_Orange\").value)>0)return \"#FF7A00\"; if((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/YellowFlag\").value)>0)return \"#FFC20E\"; if((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/BlueFlag\").value)>0)return \"#2F7BFF\"; if((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/WhiteFlag\").value)>0)return \"#F2F4EE\"; if((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/Flag_Checkered\").value)>0)return \"#F2F4EE\"; return \"#0B0D09\";})()",
+                                "(function(){if(((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/RedFlag\").value)>0))return \"#F4221F\"; if(((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/Flag_Black\").value)>0))return \"#F2F4EE\"; if(((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/Flag_Orange\").value)>0))return \"#FF7A00\"; if(((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/YellowFlag\").value)>0))return \"#FFC20E\"; if(((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/BlueFlag\").value)>0))return \"#2F7BFF\"; if(((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/WhiteFlag\").value)>0))return \"#F2F4EE\"; if(((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/Flag_Checkered\").value)>0))return \"#F2F4EE\"; if(((function(){var on=(function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/GreenFlag\").value)>0; try{var g=(function(){return this;})()||{}; var G=g.__cnGreen||(g.__cnGreen={was:false,t:0}); var now=Date.now(); if(on&&!G.was)G.t=now; G.was=on; return on&&(now-G.t)<6000;}catch(e){return on;}})()))return \"#74D600\"; return \"#000000\";})()",
                                 "_result"
                             ],
                             "type": "METHOD_CHAINING"
                         },
                         "general.visible": {
                             "methods": [
-                                "(((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/RedFlag\").value) > 0 || (function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/Flag_Black\").value) > 0 || (function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/Flag_Orange\").value) > 0 || (function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/YellowFlag\").value) > 0 || (function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/BlueFlag\").value) > 0 || (function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/WhiteFlag\").value) > 0 || (function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/Flag_Checkered\").value) > 0) ? 1 : 0) ? 1 : 0",
+                                "((((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/RedFlag\").value)>0) || ((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/Flag_Black\").value)>0) || ((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/Flag_Orange\").value)>0) || ((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/YellowFlag\").value)>0) || ((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/BlueFlag\").value)>0) || ((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/WhiteFlag\").value)>0) || ((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/Flag_Checkered\").value)>0) || ((function(){var on=(function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/GreenFlag\").value)>0; try{var g=(function(){return this;})()||{}; var G=g.__cnGreen||(g.__cnGreen={was:false,t:0}); var now=Date.now(); if(on&&!G.was)G.t=now; G.was=on; return on&&(now-G.t)<6000;}catch(e){return on;}})())) ? 1 : 0) ? 1 : 0",
                                 "_result"
                             ],
                             "type": "METHOD_CHAINING"
@@ -21252,7 +21814,7 @@
                         "x": 0,
                         "y": 712
                     },
-                    "id": 281,
+                    "id": 287,
                     "macros": {},
                     "name": "Flag frame bottom",
                     "plugins": [],
@@ -21263,14 +21825,14 @@
                     "binding": {
                         "general.backgroundColor": {
                             "methods": [
-                                "(function(){if((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/RedFlag\").value)>0)return \"#F4221F\"; if((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/Flag_Black\").value)>0)return \"#F2F4EE\"; if((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/Flag_Orange\").value)>0)return \"#FF7A00\"; if((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/YellowFlag\").value)>0)return \"#FFC20E\"; if((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/BlueFlag\").value)>0)return \"#2F7BFF\"; if((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/WhiteFlag\").value)>0)return \"#F2F4EE\"; if((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/Flag_Checkered\").value)>0)return \"#F2F4EE\"; return \"#0B0D09\";})()",
+                                "(function(){if(((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/RedFlag\").value)>0))return \"#F4221F\"; if(((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/Flag_Black\").value)>0))return \"#F2F4EE\"; if(((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/Flag_Orange\").value)>0))return \"#FF7A00\"; if(((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/YellowFlag\").value)>0))return \"#FFC20E\"; if(((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/BlueFlag\").value)>0))return \"#2F7BFF\"; if(((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/WhiteFlag\").value)>0))return \"#F2F4EE\"; if(((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/Flag_Checkered\").value)>0))return \"#F2F4EE\"; if(((function(){var on=(function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/GreenFlag\").value)>0; try{var g=(function(){return this;})()||{}; var G=g.__cnGreen||(g.__cnGreen={was:false,t:0}); var now=Date.now(); if(on&&!G.was)G.t=now; G.was=on; return on&&(now-G.t)<6000;}catch(e){return on;}})()))return \"#74D600\"; return \"#000000\";})()",
                                 "_result"
                             ],
                             "type": "METHOD_CHAINING"
                         },
                         "general.visible": {
                             "methods": [
-                                "(((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/RedFlag\").value) > 0 || (function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/Flag_Black\").value) > 0 || (function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/Flag_Orange\").value) > 0 || (function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/YellowFlag\").value) > 0 || (function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/BlueFlag\").value) > 0 || (function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/WhiteFlag\").value) > 0 || (function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/Flag_Checkered\").value) > 0) ? 1 : 0) ? 1 : 0",
+                                "((((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/RedFlag\").value)>0) || ((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/Flag_Black\").value)>0) || ((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/Flag_Orange\").value)>0) || ((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/YellowFlag\").value)>0) || ((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/BlueFlag\").value)>0) || ((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/WhiteFlag\").value)>0) || ((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/Flag_Checkered\").value)>0) || ((function(){var on=(function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/GreenFlag\").value)>0; try{var g=(function(){return this;})()||{}; var G=g.__cnGreen||(g.__cnGreen={was:false,t:0}); var now=Date.now(); if(on&&!G.was)G.t=now; G.was=on; return on&&(now-G.t)<6000;}catch(e){return on;}})())) ? 1 : 0) ? 1 : 0",
                                 "_result"
                             ],
                             "type": "METHOD_CHAINING"
@@ -21336,7 +21898,7 @@
                         "x": 0,
                         "y": 0
                     },
-                    "id": 282,
+                    "id": 288,
                     "macros": {},
                     "name": "Flag frame left",
                     "plugins": [],
@@ -21347,14 +21909,14 @@
                     "binding": {
                         "general.backgroundColor": {
                             "methods": [
-                                "(function(){if((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/RedFlag\").value)>0)return \"#F4221F\"; if((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/Flag_Black\").value)>0)return \"#F2F4EE\"; if((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/Flag_Orange\").value)>0)return \"#FF7A00\"; if((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/YellowFlag\").value)>0)return \"#FFC20E\"; if((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/BlueFlag\").value)>0)return \"#2F7BFF\"; if((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/WhiteFlag\").value)>0)return \"#F2F4EE\"; if((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/Flag_Checkered\").value)>0)return \"#F2F4EE\"; return \"#0B0D09\";})()",
+                                "(function(){if(((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/RedFlag\").value)>0))return \"#F4221F\"; if(((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/Flag_Black\").value)>0))return \"#F2F4EE\"; if(((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/Flag_Orange\").value)>0))return \"#FF7A00\"; if(((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/YellowFlag\").value)>0))return \"#FFC20E\"; if(((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/BlueFlag\").value)>0))return \"#2F7BFF\"; if(((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/WhiteFlag\").value)>0))return \"#F2F4EE\"; if(((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/Flag_Checkered\").value)>0))return \"#F2F4EE\"; if(((function(){var on=(function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/GreenFlag\").value)>0; try{var g=(function(){return this;})()||{}; var G=g.__cnGreen||(g.__cnGreen={was:false,t:0}); var now=Date.now(); if(on&&!G.was)G.t=now; G.was=on; return on&&(now-G.t)<6000;}catch(e){return on;}})()))return \"#74D600\"; return \"#000000\";})()",
                                 "_result"
                             ],
                             "type": "METHOD_CHAINING"
                         },
                         "general.visible": {
                             "methods": [
-                                "(((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/RedFlag\").value) > 0 || (function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/Flag_Black\").value) > 0 || (function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/Flag_Orange\").value) > 0 || (function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/YellowFlag\").value) > 0 || (function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/BlueFlag\").value) > 0 || (function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/WhiteFlag\").value) > 0 || (function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/Flag_Checkered\").value) > 0) ? 1 : 0) ? 1 : 0",
+                                "((((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/RedFlag\").value)>0) || ((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/Flag_Black\").value)>0) || ((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/Flag_Orange\").value)>0) || ((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/YellowFlag\").value)>0) || ((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/BlueFlag\").value)>0) || ((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/WhiteFlag\").value)>0) || ((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/Flag_Checkered\").value)>0) || ((function(){var on=(function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/GreenFlag\").value)>0; try{var g=(function(){return this;})()||{}; var G=g.__cnGreen||(g.__cnGreen={was:false,t:0}); var now=Date.now(); if(on&&!G.was)G.t=now; G.was=on; return on&&(now-G.t)<6000;}catch(e){return on;}})())) ? 1 : 0) ? 1 : 0",
                                 "_result"
                             ],
                             "type": "METHOD_CHAINING"
@@ -21420,7 +21982,7 @@
                         "x": 1272,
                         "y": 0
                     },
-                    "id": 283,
+                    "id": 289,
                     "macros": {},
                     "name": "Flag frame right",
                     "plugins": [],
@@ -21431,21 +21993,21 @@
                     "binding": {
                         "general.visible": {
                             "methods": [
-                                "(((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/RedFlag\").value) > 0 || (function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/Flag_Black\").value) > 0 || (function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/Flag_Orange\").value) > 0 || (function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/YellowFlag\").value) > 0 || (function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/BlueFlag\").value) > 0 || (function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/WhiteFlag\").value) > 0 || (function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/Flag_Checkered\").value) > 0) ? 1 : 0) ? 1 : 0",
+                                "((((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/RedFlag\").value)>0) || ((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/Flag_Black\").value)>0) || ((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/Flag_Orange\").value)>0) || ((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/YellowFlag\").value)>0) || ((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/BlueFlag\").value)>0) || ((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/WhiteFlag\").value)>0) || ((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/Flag_Checkered\").value)>0) || ((function(){var on=(function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/GreenFlag\").value)>0; try{var g=(function(){return this;})()||{}; var G=g.__cnGreen||(g.__cnGreen={was:false,t:0}); var now=Date.now(); if(on&&!G.was)G.t=now; G.was=on; return on&&(now-G.t)<6000;}catch(e){return on;}})())) ? 1 : 0) ? 1 : 0",
                                 "_result"
                             ],
                             "type": "METHOD_CHAINING"
                         },
                         "text.fontColor": {
                             "methods": [
-                                "(function(){if((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/RedFlag\").value)>0)return \"#F4221F\"; if((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/Flag_Black\").value)>0)return \"#F2F4EE\"; if((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/Flag_Orange\").value)>0)return \"#FF7A00\"; if((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/YellowFlag\").value)>0)return \"#FFC20E\"; if((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/BlueFlag\").value)>0)return \"#2F7BFF\"; if((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/WhiteFlag\").value)>0)return \"#F2F4EE\"; if((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/Flag_Checkered\").value)>0)return \"#F2F4EE\"; return \"#0B0D09\";})()",
+                                "(function(){if(((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/RedFlag\").value)>0))return \"#F4221F\"; if(((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/Flag_Black\").value)>0))return \"#F2F4EE\"; if(((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/Flag_Orange\").value)>0))return \"#FF7A00\"; if(((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/YellowFlag\").value)>0))return \"#FFC20E\"; if(((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/BlueFlag\").value)>0))return \"#2F7BFF\"; if(((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/WhiteFlag\").value)>0))return \"#F2F4EE\"; if(((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/Flag_Checkered\").value)>0))return \"#F2F4EE\"; if(((function(){var on=(function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/GreenFlag\").value)>0; try{var g=(function(){return this;})()||{}; var G=g.__cnGreen||(g.__cnGreen={was:false,t:0}); var now=Date.now(); if(on&&!G.was)G.t=now; G.was=on; return on&&(now-G.t)<6000;}catch(e){return on;}})()))return \"#74D600\"; return \"#000000\";})()",
                                 "_result"
                             ],
                             "type": "METHOD_CHAINING"
                         },
                         "text.text": {
                             "methods": [
-                                "(function(){if((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/RedFlag\").value)>0)return \"RED FLAG\"; if((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/Flag_Black\").value)>0)return \"BLACK FLAG\"; if((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/Flag_Orange\").value)>0)return \"MEATBALL\"; if((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/YellowFlag\").value)>0)return \"YELLOW FLAG\"; if((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/BlueFlag\").value)>0)return \"BLUE FLAG\"; if((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/WhiteFlag\").value)>0)return \"WHITE FLAG\"; if((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/Flag_Checkered\").value)>0)return \"CHEQUERED\"; return \"\";})()",
+                                "(function(){if(((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/RedFlag\").value)>0))return \"RED FLAG\"; if(((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/Flag_Black\").value)>0))return \"BLACK FLAG\"; if(((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/Flag_Orange\").value)>0))return \"MEATBALL\"; if(((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/YellowFlag\").value)>0))return \"YELLOW FLAG\"; if(((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/BlueFlag\").value)>0))return \"BLUE FLAG\"; if(((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/WhiteFlag\").value)>0))return \"WHITE FLAG\"; if(((function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/Flag_Checkered\").value)>0))return \"CHEQUERED\"; if(((function(){var on=(function(v){v=Number(v); return (isFinite(v)&&Math.abs(v)<1e9)?v:0;})(Telemetry.get(\"v1/gameData/GreenFlag\").value)>0; try{var g=(function(){return this;})()||{}; var G=g.__cnGreen||(g.__cnGreen={was:false,t:0}); var now=Date.now(); if(on&&!G.was)G.t=now; G.was=on; return on&&(now-G.t)<6000;}catch(e){return on;}})()))return \"GREEN FLAG\"; return \"\";})()",
                                 "_result"
                             ],
                             "type": "METHOD_CHAINING"
@@ -21503,7 +22065,7 @@
                         "x": 480,
                         "y": 120
                     },
-                    "id": 284,
+                    "id": 290,
                     "macros": {},
                     "name": "Flag name",
                     "plugins": [],
@@ -21563,7 +22125,7 @@
                 "y": 0
             },
             "guides": [],
-            "id": 145,
+            "id": 150,
             "image": {
                 "src": ""
             },
@@ -21597,7 +22159,7 @@
     },
     "id": 0,
     "imageResources": [],
-    "lastModified": 1795725168,
+    "lastModified": 1796792144,
     "macros": {},
     "name": "Esagono Verde CM2",
     "plugins": [],

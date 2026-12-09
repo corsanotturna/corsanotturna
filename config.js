@@ -45,11 +45,11 @@ window.CORSA = {
         "Qualifying page with a lap progress bar"
       ],
       pages: [
-        { label: "Race", image: "esagono-verde-cm2-race.png" },
-        { label: "Qualifying", image: "esagono-verde-cm2-qualifying.png" },
-        { label: "Yellow flag", image: "esagono-verde-cm2-flag.png" }
+        { label: "Race", image: "img/dashes/esagono-verde-cm2-race.png" },
+        { label: "Qualifying", image: "img/dashes/esagono-verde-cm2-qualifying.png" },
+        { label: "Yellow flag", image: "img/dashes/esagono-verde-cm2-flag.png" }
       ],
-      download: "esagono-verde-cm2.mzdash",
+      download: "downloads/esagono-verde-cm2.mzdash",
       downloadLabel: "Download for CM2",
       size: "894 KB",
       version: "1.2",
