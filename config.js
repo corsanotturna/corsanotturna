@@ -34,12 +34,14 @@ window.CORSA = {
       description: "Everything you need during the race, on one clean screen. A qualifying page keeps your delta, best lap and time left in the session in view.",
       features: [
         "Shift lights, gear and speed, with the gear turning red in neutral",
-        "Position and gaps to the cars ahead and behind",
-        "Current lap, predicted lap and live delta",
+        "Position out of the number of cars",
+        "Gaps to the cars ahead and behind, with their positions",
+        "Current lap, predicted lap and lap count",
+        "Live delta, green when you're gaining and yellow when you're losing",
         "Fuel in gallons, with laps of fuel left that keeps counting after a garage visit",
         "Laps left turns yellow, then red, with a LOW FUEL warning in the gear hexagon",
         "TC, ABS, brake bias and engine map",
-        "Flag and pit limiter alerts",
+        "Flag alerts, including a green flag at the start, and a pit limiter alert",
         "Qualifying page with a lap progress bar"
       ],
       pages: [
@@ -49,10 +51,11 @@ window.CORSA = {
       ],
       download: "downloads/esagono-verde-cm2.mzdash",
       downloadLabel: "Download for CM2",
-      size: "864 KB",
-      version: "1.1",
-      updated: "November 26, 2026",
+      size: "894 KB",
+      version: "1.2",
+      updated: "December 8, 2026",
       history: [
+        { version: "1.2", date: "December 8, 2026", note: "Lap count on the race page, the number of cars next to your position, positions on the gap boxes, green lap progress markers and a green flag alert" },
         { version: "1.1", date: "November 26, 2026", note: "Fuel in gallons, laps left that turns yellow then red, a LOW FUEL warning, a refreshed gear hexagon and a flag on the qualifying page" },
         { version: "1.0", date: "November 23, 2026", note: "First release" }
       ]
