@@ -10,7 +10,7 @@ window.CORSA = {
   kofi: "https://ko-fi.com/corsanotturna",
 
   // A contact email, for example "hello@yourdomain.com"
-  email: "",
+  email: "sadmin@corsanotturna.com",
 
   // Your Formspree form link, for example "https://formspree.io/f/abcd1234".
   // While this is "", the contact form stays hidden.
