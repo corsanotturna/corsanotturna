@@ -82,6 +82,64 @@ window.CORSA = {
       history: [
         { version: "1.0", date: "November 25, 2026", note: "First release" }
       ]
+    },
+    {
+      name: "Rosso CM2",
+      device: "MOZA CM2 dash, 1280×720",
+      description: "A classic yellow rev dial in the middle, with your timing on the left and fuel, car settings and gaps on the right. The dial glows red at the shift point and amber in the pit lane.",
+      features: [
+        "Yellow rev dial with a red trail that glows at the shift point",
+        "Big gear and speed in mph in the middle of the dial",
+        "Position, lap, current, last, best and predicted lap",
+        "Live delta with a gauge from -1 to +1 beside it",
+        "Fuel in gallons, gallons per lap and a fuel gauge from F to E",
+        "Laps of fuel left that turns amber, then red",
+        "TC, TC2, ABS, brake bias and gaps to the cars ahead and behind",
+        "Engine map dial that lights up the current setting",
+        "Pit limiter alert that lights the dial and the PIT button",
+        "Flag alerts under the dial"
+      ],
+      pages: [
+        { label: "Race", image: "img/dashes/rosso-cm2-race.png" },
+        { label: "Shift point", image: "img/dashes/rosso-cm2-shift.png" },
+        { label: "Pit limiter", image: "img/dashes/rosso-cm2-pit.png" }
+      ],
+      download: "downloads/rosso-cm2.mzdash",
+      downloadLabel: "Download for CM2",
+      size: "308 KB",
+      version: "1.0",
+      updated: "November 30, 2026",
+      history: [
+        { version: "1.0", date: "November 30, 2026", note: "First release" }
+      ]
+    },
+    {
+      name: "Tricolore SCV12",
+      device: "MOZA ESSENZA SCV12 wheel, 4.3-inch screen",
+      description: "A bold wheel dash with an outlined gear and speed in the middle and the tricolore running top to bottom. Everything you need for a stint fits on one screen.",
+      features: [
+        "Shift lights built into the bands across the top",
+        "Big outlined gear with speed in mph underneath",
+        "Position and laps completed out of the race total",
+        "Current lap, last lap and predicted lap",
+        "Live delta with a bar, green when you're faster and red when you're slower",
+        "Fuel in gallons with a fuel bar, fuel per lap and laps of fuel left",
+        "Gaps to the cars ahead and behind, with their positions",
+        "TC, TC2, ABS, brake bias and engine map",
+        "Pit limiter alert with hazard stripes across the top"
+      ],
+      pages: [
+        { label: "Race", image: "img/dashes/tricolore-scv12-race.png" },
+        { label: "Pit limiter", image: "img/dashes/tricolore-scv12-pit.png" }
+      ],
+      download: "downloads/tricolore-scv12.mzdash",
+      downloadLabel: "Download for SCV12",
+      size: "132 KB",
+      version: "1.0",
+      updated: "November 27, 2026",
+      history: [
+        { version: "1.0", date: "November 27, 2026", note: "First release" }
+      ]
     }
   ]
 };
