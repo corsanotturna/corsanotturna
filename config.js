@@ -61,6 +61,34 @@ window.CORSA = {
       ]
     },
     {
+      name: "Esagono Verde KS Pro",
+      device: "MOZA KS Pro wheel, 780×248",
+      description: "The Esagono Verde look on your KS Pro wheel, with a big gear in the green hexagon, speed on the left and TC and ABS on the right. A pit page has your fuel, and tail lights in the corners light up when you brake.",
+      features: [
+        "Shift lights that fill green, then yellow, then red",
+        "Big gear in the hexagon, with a red N in neutral",
+        "Speed in mph, TC and ABS on the main page",
+        "LOW FUEL warning in the hexagon that turns yellow, then red",
+        "Tail lights in the bottom corners that light up one by one when you brake",
+        "Pit limiter strip across the shift lights",
+        "Pit page with fuel in gallons, gallons per lap and laps of fuel left",
+        "Laps left turns yellow, then red"
+      ],
+      pages: [
+        { label: "Main", image: "img/dashes/esagono-verde-ks-pro-main.png" },
+        { label: "Braking", image: "img/dashes/esagono-verde-ks-pro-brake.png" },
+        { label: "Pit", image: "img/dashes/esagono-verde-ks-pro-pit.png" }
+      ],
+      download: "downloads/esagono-verde-ks-pro.mzdash",
+      downloadLabel: "Download for KS Pro",
+      size: "698 KB",
+      version: "1.0",
+      updated: "November 25, 2026",
+      history: [
+        { version: "1.0", date: "November 25, 2026", note: "First release" }
+      ]
+    },
+    {
       name: "Biturbo KS Pro",
       device: "MOZA KS Pro wheel, 780×248",
       description: "A bold wheel dash with a big gear readout in the middle and the numbers you check most on either side. Switch to the pit page for fuel when it's time to stop.",
