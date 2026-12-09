@@ -7,7 +7,7 @@
 window.CORSA = {
 
   // Your Ko-fi page, for example "https://ko-fi.com/corsanotturna"
-  kofi: "",
+  kofi: "https://ko-fi.com/corsanotturna",
 
   // A contact email, for example "hello@yourdomain.com"
   email: "",
